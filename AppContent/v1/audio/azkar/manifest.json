@@ -407,6 +407,13 @@
    "sha256": "bb5fbcd0cce781c52d225aba7b6a200eaaa1f6fceef75b69e75ac4f80e906e6d",
    "ms": 78049
   },
+  "OD-077-2": {
+   "file": "opendua/OD-077-2.mp3",
+   "reciter": "jumah",
+   "bytes": 833434,
+   "sha256": "20ab2391214d2e73024fd313305d80fd40426556d7384cd96ec4a10da636312c",
+   "ms": 83251
+  },
   "OD-078-1": {
    "file": "opendua/OD-078-1.mp3",
    "reciter": "jumah",
@@ -497,6 +504,13 @@
    "bytes": 171752,
    "sha256": "25a44eb0e1824e0ecf8a6e756539cea35661905215eba55a9c991cf11db4efa9",
    "ms": 17072
+  },
+  "OD-088": {
+   "file": "opendua/OD-088.mp3",
+   "reciter": "jumah",
+   "bytes": 242552,
+   "sha256": "67c6a14f436d19b5da4e0033bcc7ccf1eaa20908a82d6b2b6bd665ed02b5687e",
+   "ms": 24149
   },
   "OD-089-1": {
    "file": "opendua/OD-089-1.mp3",
@@ -1151,6 +1165,13 @@
    "category": "أذكار الصباح",
    "index": 16
   },
+  "163dae531cc00f8b1577cde14ee0d95e437324a5c3f6fd6f74af746489891638": {
+   "clips": {
+    "jumah": "OD-088"
+   },
+   "category": "أذكار الصباح",
+   "index": 17
+  },
   "68a280bc6e189159791b12c3e0a30666213131eed76fe29dc63d67af4b0350d1": {
    "clips": {
     "jumah": "OD-089-1"
@@ -1199,6 +1220,13 @@
    },
    "category": "أذكار الصباح",
    "index": 30
+  },
+  "7839daffad4376f7456e128dd13b358030360b75be897e11a4f18057501165a4": {
+   "clips": {
+    "jumah": "OD-077-2"
+   },
+   "category": "أذكار المساء",
+   "index": 36
   },
   "dd773b70e09c5a7c0861fb6f8522d4b6b2ab0b9e036836d4ca039ce54df2d0e6": {
    "clips": {
