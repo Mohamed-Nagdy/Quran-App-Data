@@ -1,0 +1,1288 @@
+{
+ "v": 1,
+ "base": "https://raw.githubusercontent.com/Mohamed-Nagdy/Quran-App-Data/main/AppContent/v1/audio/azkar/",
+ "defaultReciter": "jumah",
+ "reciters": {
+  "jumah": {
+   "name": {
+    "ar": "محمد جمعة",
+    "en": "Muhammad Jumah"
+   },
+   "credit": "Recitation by Muhammad Jumah for OpenDua",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "https://opendua.org/licence/audio"
+  }
+ },
+ "clips": {
+  "OD-001": {
+   "file": "opendua/OD-001.mp3",
+   "reciter": "jumah",
+   "bytes": 160952,
+   "sha256": "5ec821cf0c6538f5fc1f34833af8bdbff4da515849ae6e29a8a9d2430644f128",
+   "ms": 16006
+  },
+  "OD-002": {
+   "file": "opendua/OD-002.mp3",
+   "reciter": "jumah",
+   "bytes": 494312,
+   "sha256": "3414621c99d694cad116cdf6c4560c77222fdbb47f722fb114fe890a8b2c0035",
+   "ms": 49336
+  },
+  "OD-003": {
+   "file": "opendua/OD-003.mp3",
+   "reciter": "jumah",
+   "bytes": 130472,
+   "sha256": "28317506a10d61e8d8387d15a20527f24aef33af8002273a9fefcd65861d083d",
+   "ms": 12946
+  },
+  "OD-006": {
+   "file": "opendua/OD-006.mp3",
+   "reciter": "jumah",
+   "bytes": 185912,
+   "sha256": "0306564a7f072e18e391cdef26f81275aa47668380520e2594e33aff51abfe5f",
+   "ms": 18500
+  },
+  "OD-007": {
+   "file": "opendua/OD-007.mp3",
+   "reciter": "jumah",
+   "bytes": 48872,
+   "sha256": "21f0d3c25494ab354b5b8662043043a36133f68ab184fcb3f6c7a2755452a381",
+   "ms": 4789
+  },
+  "OD-008": {
+   "file": "opendua/OD-008.mp3",
+   "reciter": "jumah",
+   "bytes": 96392,
+   "sha256": "6754589d422838f12a6a3513116971bf407937181c5601214dfd48f9ba23f4b5",
+   "ms": 9529
+  },
+  "OD-009": {
+   "file": "opendua/OD-009.mp3",
+   "reciter": "jumah",
+   "bytes": 23432,
+   "sha256": "fc2a12f8010c5f53128b25d742a7c90fcf0e27c40d7bd3fa2ac0336d23a77eb3",
+   "ms": 2236
+  },
+  "OD-010": {
+   "file": "opendua/OD-010.mp3",
+   "reciter": "jumah",
+   "bytes": 99752,
+   "sha256": "2a1310bdb74411a8a888af247b81cbd548a73054af1c2f8d7a3047e24d34dc5a",
+   "ms": 9872
+  },
+  "OD-011": {
+   "file": "opendua/OD-011.mp3",
+   "reciter": "jumah",
+   "bytes": 17432,
+   "sha256": "f4c32bf530de8ee45599cbfe9de32a6b46015c946f684d8e952b3bc35735624d",
+   "ms": 1644
+  },
+  "OD-013": {
+   "file": "opendua/OD-013.mp3",
+   "reciter": "jumah",
+   "bytes": 192392,
+   "sha256": "2baf9b29015694376eb651a96793c31bba9add9604efd5949207f5892271819c",
+   "ms": 19148
+  },
+  "OD-014": {
+   "file": "opendua/OD-014.mp3",
+   "reciter": "jumah",
+   "bytes": 129032,
+   "sha256": "85863390ab42b08aac99199f7b6889a680a97dc41e6729c623b9dfb058418ccf",
+   "ms": 12806
+  },
+  "OD-015": {
+   "file": "opendua/OD-015.mp3",
+   "reciter": "jumah",
+   "bytes": 169112,
+   "sha256": "23c005d55ef8acb4ad5e997dc3007644958f7e2da94296fedc9a2647d8cab2c0",
+   "ms": 16821
+  },
+  "OD-016": {
+   "file": "opendua/OD-016.mp3",
+   "reciter": "jumah",
+   "bytes": 136952,
+   "sha256": "509d426c9cbd355e29943ee6f20fbb9b9aee422f412e8b673439c1db51d21eca",
+   "ms": 13604
+  },
+  "OD-017": {
+   "file": "opendua/OD-017.mp3",
+   "reciter": "jumah",
+   "bytes": 182792,
+   "sha256": "08d0d9120a9c11b6e2d8483dbb5797e3488c73f9ff8a1d7ee9966c4932c5bce9",
+   "ms": 18170
+  },
+  "OD-020": {
+   "file": "opendua/OD-020.mp3",
+   "reciter": "jumah",
+   "bytes": 315272,
+   "sha256": "6cb854f2f767112e8700c35ad18c45f11bde7c005d4a8bc7c355068abbb3eac1",
+   "ms": 31421
+  },
+  "OD-021": {
+   "file": "opendua/OD-021.mp3",
+   "reciter": "jumah",
+   "bytes": 227192,
+   "sha256": "5b900ddca06233b5aa491477503700385f0b8be41d00d8f4536615807738f14d",
+   "ms": 22618
+  },
+  "OD-027": {
+   "file": "opendua/OD-027.mp3",
+   "reciter": "jumah",
+   "bytes": 250472,
+   "sha256": "1d778ffa482bafa0fee0e5dd54430a6f5b87162c00186495824b66a6ab14a495",
+   "ms": 24950
+  },
+  "OD-028": {
+   "file": "opendua/OD-028.mp3",
+   "reciter": "jumah",
+   "bytes": 161192,
+   "sha256": "982af3b30889296f32cc3e7627422fa340512334ca0aa07b969f6d19b4a9a158",
+   "ms": 16019
+  },
+  "OD-030": {
+   "file": "opendua/OD-030.mp3",
+   "reciter": "jumah",
+   "bytes": 502472,
+   "sha256": "7a380e60c596ca27333d987545263ec6297ecbd614bb6c2322860f1f8c70485d",
+   "ms": 50142
+  },
+  "OD-034": {
+   "file": "opendua/OD-034.mp3",
+   "reciter": "jumah",
+   "bytes": 104072,
+   "sha256": "b132c6f690bac402d6d0d57d03dc2c71a484b429dfa6af3a24e1b0abf32a874a",
+   "ms": 10305
+  },
+  "OD-035": {
+   "file": "opendua/OD-035.mp3",
+   "reciter": "jumah",
+   "bytes": 75512,
+   "sha256": "16e4ebaa7ab9722ab7f23cd8ec7c1f715e93c4f4edee587d27610483deba1b5d",
+   "ms": 7441
+  },
+  "OD-037": {
+   "file": "opendua/OD-037.mp3",
+   "reciter": "jumah",
+   "bytes": 141272,
+   "sha256": "6c938682cae82653fd07a861f9ff3dc75a9bae7f14b0ddd6eeb04df1211033e6",
+   "ms": 14028
+  },
+  "OD-038": {
+   "file": "opendua/OD-038.mp3",
+   "reciter": "jumah",
+   "bytes": 41672,
+   "sha256": "32f0a0320b8cc08bfd1b38bc90fa50e4d810cc015e0bb4a46e61e8ab92410620",
+   "ms": 4073
+  },
+  "OD-039": {
+   "file": "opendua/OD-039.mp3",
+   "reciter": "jumah",
+   "bytes": 114152,
+   "sha256": "6b3886ec724032276a6ff25cdbb8beaed54fbf0b7bc336e029b592afe303ec51",
+   "ms": 11321
+  },
+  "OD-040": {
+   "file": "opendua/OD-040.mp3",
+   "reciter": "jumah",
+   "bytes": 430952,
+   "sha256": "5c1d5aebfdb49bb027dfcb91b8357c9d1e934ebd4f51efe012e9b9ec6dbaa15a",
+   "ms": 43000
+  },
+  "OD-044": {
+   "file": "opendua/OD-044.mp3",
+   "reciter": "jumah",
+   "bytes": 292952,
+   "sha256": "65254151ee96f53e2a3ba8f686d13007519704f6a597330e6cc54995d9a0dfe6",
+   "ms": 29207
+  },
+  "OD-046": {
+   "file": "opendua/OD-046.mp3",
+   "reciter": "jumah",
+   "bytes": 138872,
+   "sha256": "2f573a215507f86d57243950dc8f3e4e160b165cf3d6fac09a3c75b09e97b0da",
+   "ms": 13782
+  },
+  "OD-047": {
+   "file": "opendua/OD-047.mp3",
+   "reciter": "jumah",
+   "bytes": 233672,
+   "sha256": "f40acdd211e3fa5a5162fed15bcfe655dc8e46389f3f06b6b7277e68d13dedf9",
+   "ms": 23276
+  },
+  "OD-048": {
+   "file": "opendua/OD-048.mp3",
+   "reciter": "jumah",
+   "bytes": 37832,
+   "sha256": "509369ed6ee327d7c9d101cd59440e7aa54dd7ff980353b488c0f0e30e6471fc",
+   "ms": 3693
+  },
+  "OD-049": {
+   "file": "opendua/OD-049.mp3",
+   "reciter": "jumah",
+   "bytes": 140072,
+   "sha256": "0cd928083596a00cad8825be26cd5cde7295f5f838f3ccb0a119b144dd36a845",
+   "ms": 13915
+  },
+  "OD-051": {
+   "file": "opendua/OD-051.mp3",
+   "reciter": "jumah",
+   "bytes": 229112,
+   "sha256": "0f9531d92a847c0f6c6b3d4b813aad1c8b9c1056276a0dba9bcad1b8f9c8389e",
+   "ms": 22821
+  },
+  "OD-052": {
+   "file": "opendua/OD-052.mp3",
+   "reciter": "jumah",
+   "bytes": 431912,
+   "sha256": "6d3209b86fe61e14c0d53c456bc89dfae78500959a7aa3463584a539455645eb",
+   "ms": 43084
+  },
+  "OD-053": {
+   "file": "opendua/OD-053.mp3",
+   "reciter": "jumah",
+   "bytes": 645752,
+   "sha256": "9bdb16e4cec858add500f8188685d50325630c7239b40d6b4d2d603fc6e22d83",
+   "ms": 64472
+  },
+  "OD-054": {
+   "file": "opendua/OD-054.mp3",
+   "reciter": "jumah",
+   "bytes": 385832,
+   "sha256": "873237d7e93ac0450894bd0781da415ad3b7b9a7419f9eee32af903af0380dc0",
+   "ms": 38494
+  },
+  "OD-055": {
+   "file": "opendua/OD-055.mp3",
+   "reciter": "jumah",
+   "bytes": 272312,
+   "sha256": "7977266468420c275c97876b18d7dbae4b5530646e083c13b0289b6e73570a08",
+   "ms": 27135
+  },
+  "OD-056": {
+   "file": "opendua/OD-056.mp3",
+   "reciter": "jumah",
+   "bytes": 256712,
+   "sha256": "28dc6e39bf7b6fbe4a7426266b37a808c9b18f86799d7abdd29268c9dfca93fb",
+   "ms": 25571
+  },
+  "OD-057": {
+   "file": "opendua/OD-057.mp3",
+   "reciter": "jumah",
+   "bytes": 234632,
+   "sha256": "d984b1a8ce123208402dc02f24b8f22c4bf71dbe7f1085d9f29f391057fbbf62",
+   "ms": 23358
+  },
+  "OD-058": {
+   "file": "opendua/OD-058.mp3",
+   "reciter": "jumah",
+   "bytes": 287432,
+   "sha256": "31cb991ed277e2091d06af305db53b420d8e85e66fcdc166d479893e26f310b2",
+   "ms": 28640
+  },
+  "OD-059": {
+   "file": "opendua/OD-059.mp3",
+   "reciter": "jumah",
+   "bytes": 97112,
+   "sha256": "4241744f6c3575f7c74620f535f080ad14f1249c3643e9f63ec89f303a622b57",
+   "ms": 9615
+  },
+  "OD-060": {
+   "file": "opendua/OD-060.mp3",
+   "reciter": "jumah",
+   "bytes": 235592,
+   "sha256": "0ebcd8101b9fd203aeae5ed1a5d3419349d59a004c48d90177d63dea7b8ee0d6",
+   "ms": 23469
+  },
+  "OD-061": {
+   "file": "opendua/OD-061.mp3",
+   "reciter": "jumah",
+   "bytes": 120632,
+   "sha256": "bbe998b93e317f72ec5868330266829df1a03c66ddfb78583966833428ab914b",
+   "ms": 11975
+  },
+  "OD-062": {
+   "file": "opendua/OD-062.mp3",
+   "reciter": "jumah",
+   "bytes": 899672,
+   "sha256": "c6d9be90e6f03d79f109a9fd24c4e4539f333d610ca90336bc0e7a65e1d34ef2",
+   "ms": 89874
+  },
+  "OD-063": {
+   "file": "opendua/OD-063.mp3",
+   "reciter": "jumah",
+   "bytes": 339032,
+   "sha256": "167aa4ab90ad0d4e576f5725787082a5c32f8eb69b121ab45be44d6cf6d03172",
+   "ms": 33802
+  },
+  "OD-064": {
+   "file": "opendua/OD-064.mp3",
+   "reciter": "jumah",
+   "bytes": 468872,
+   "sha256": "da1f369618aad67eacb209989cca534610b466ce4d34a95b3f18f9991ae2aa24",
+   "ms": 46784
+  },
+  "OD-067": {
+   "file": "opendua/OD-067.mp3",
+   "reciter": "jumah",
+   "bytes": 328232,
+   "sha256": "e290cf5e094a4283c18a3b8a21f51ae4ee3b01b13b5ce3f1688c46d9594d3e0e",
+   "ms": 32720
+  },
+  "OD-069": {
+   "file": "opendua/OD-069.mp3",
+   "reciter": "jumah",
+   "bytes": 277112,
+   "sha256": "6be872159805a3338b127f6b435bf5a02f45b53dcdec504e84522eb540ed7aa2",
+   "ms": 27619
+  },
+  "OD-070": {
+   "file": "opendua/OD-070.mp3",
+   "reciter": "jumah",
+   "bytes": 891992,
+   "sha256": "19de3295afac75820e7e9953c9a8e79ea6d66ac9fd6e9cab75dcfea3f68f50a3",
+   "ms": 89109
+  },
+  "OD-071": {
+   "file": "opendua/OD-071.mp3",
+   "reciter": "jumah",
+   "bytes": 647912,
+   "sha256": "0bbed6ce9d2d64cb400ee46a4286e6a8c482bdae932d69b4391d3f272069221f",
+   "ms": 64684
+  },
+  "OD-073": {
+   "file": "opendua/OD-073.mp3",
+   "reciter": "jumah",
+   "bytes": 183992,
+   "sha256": "724fbaf854e00dd8e138a699fc2a85b78b07fd62fd889ea933cd7a2127cdc7fe",
+   "ms": 18297
+  },
+  "OD-075": {
+   "file": "opendua/OD-075.mp3",
+   "reciter": "jumah",
+   "bytes": 838232,
+   "sha256": "19ebf9863699da2794f28f23aaa99b6c4723ad78e149f1bd7461edfc34664f07",
+   "ms": 83722
+  },
+  "OD-078-1": {
+   "file": "opendua/OD-078-1.mp3",
+   "reciter": "jumah",
+   "bytes": 190714,
+   "sha256": "a078a281afb99a48205da157a2329fa1428502a0d9bc88b3746fcc2f454a2f95",
+   "ms": 18974
+  },
+  "OD-078-2": {
+   "file": "opendua/OD-078-2.mp3",
+   "reciter": "jumah",
+   "bytes": 215194,
+   "sha256": "3f91bdc30cad9cb53e3670b333aab3ded5c87eb05474b7d54aa55ff4323bcebe",
+   "ms": 21427
+  },
+  "OD-079": {
+   "file": "opendua/OD-079.mp3",
+   "reciter": "jumah",
+   "bytes": 497432,
+   "sha256": "f6fc003736bd524e651eab7b510a3a34675d6a1c96c42400e5dc04cc54042338",
+   "ms": 49634
+  },
+  "OD-080-1": {
+   "file": "opendua/OD-080-1.mp3",
+   "reciter": "jumah",
+   "bytes": 417754,
+   "sha256": "371efbbe72e36c2d1d09448b07031d6f606d3e496f138cbb75c2d4f8246b0fae",
+   "ms": 41678
+  },
+  "OD-080-2": {
+   "file": "opendua/OD-080-2.mp3",
+   "reciter": "jumah",
+   "bytes": 470074,
+   "sha256": "5344f5c4fcaa9707fa46f0ca8c01b51421e34674012a735c8057ad9f3555e8b7",
+   "ms": 46915
+  },
+  "OD-081-1": {
+   "file": "opendua/OD-081-1.mp3",
+   "reciter": "jumah",
+   "bytes": 226474,
+   "sha256": "044e3d601b2984d1365bada321b15218898eb9b7e4896ec79ce1a0e024141573",
+   "ms": 22557
+  },
+  "OD-081-2": {
+   "file": "opendua/OD-081-2.mp3",
+   "reciter": "jumah",
+   "bytes": 198394,
+   "sha256": "db1cab400e2e87763e79940fd3165b3e18182918696eb64223f6eea2f34bcf1a",
+   "ms": 19729
+  },
+  "OD-083": {
+   "file": "opendua/OD-083.mp3",
+   "reciter": "jumah",
+   "bytes": 140072,
+   "sha256": "049ef4e5ef32aa2d0736656aae0c32fe496d8f6c412dd53e9f336ddfffd12842",
+   "ms": 13897
+  },
+  "OD-084": {
+   "file": "opendua/OD-084.mp3",
+   "reciter": "jumah",
+   "bytes": 721112,
+   "sha256": "1f5f1113cb8ea4bcce864cd8232bd4ec395320319d48b77a66a8c8fa6c86d054",
+   "ms": 72020
+  },
+  "OD-085": {
+   "file": "opendua/OD-085.mp3",
+   "reciter": "jumah",
+   "bytes": 365432,
+   "sha256": "3c1f903c7ad52c75dfe1aa0c084a6fe4c84090f343651a88403868d84d9914b9",
+   "ms": 36433
+  },
+  "OD-086": {
+   "file": "opendua/OD-086.mp3",
+   "reciter": "jumah",
+   "bytes": 162872,
+   "sha256": "09cc95c1a30ada18c3383ce1930aeff1993c69fe51afc55a1c8d86c89b286e65",
+   "ms": 16198
+  },
+  "OD-087": {
+   "file": "opendua/OD-087.mp3",
+   "reciter": "jumah",
+   "bytes": 171752,
+   "sha256": "25a44eb0e1824e0ecf8a6e756539cea35661905215eba55a9c991cf11db4efa9",
+   "ms": 17072
+  },
+  "OD-089-1": {
+   "file": "opendua/OD-089-1.mp3",
+   "reciter": "jumah",
+   "bytes": 377194,
+   "sha256": "398cd51f6bc9b6c9738b1f3e104ba6676200e0bc31e4bea90f329d12f5807083",
+   "ms": 37629
+  },
+  "OD-089-2": {
+   "file": "opendua/OD-089-2.mp3",
+   "reciter": "jumah",
+   "bytes": 361834,
+   "sha256": "a7410b0b7705643eb2c25db521201f32a69124d5a7a5d62bc152f8d1fee13dee",
+   "ms": 36076
+  },
+  "OD-090-1": {
+   "file": "opendua/OD-090-1.mp3",
+   "reciter": "jumah",
+   "bytes": 466954,
+   "sha256": "8373a9052cd86eaaa741e9343dc55e2f5197689906e0f6398717e5ba0800b04c",
+   "ms": 46585
+  },
+  "OD-090-2": {
+   "file": "opendua/OD-090-2.mp3",
+   "reciter": "jumah",
+   "bytes": 462634,
+   "sha256": "8d43cce6a8b3bd915b75ac614c38cf2c5eb04bd72ad90da9f0d37bce41f2ceb4",
+   "ms": 46172
+  },
+  "OD-091": {
+   "file": "opendua/OD-091.mp3",
+   "reciter": "jumah",
+   "bytes": 35912,
+   "sha256": "41dbbf2db698c7189a205fb358458216b2a80a5df1c6615a599df2dcb46ebd2a",
+   "ms": 3500
+  },
+  "OD-096": {
+   "file": "opendua/OD-096.mp3",
+   "reciter": "jumah",
+   "bytes": 65192,
+   "sha256": "e33a17bb7dec1821f76705d9d8a125e60f303fb8d10f69b80550ec3612a2f048",
+   "ms": 6414
+  },
+  "OD-097": {
+   "file": "opendua/OD-097.mp3",
+   "reciter": "jumah",
+   "bytes": 87992,
+   "sha256": "ada8ec3d2a902ca936e6b913c04d3cc7ae6f72b53448045231efcfc4ddb6d511",
+   "ms": 8694
+  },
+  "OD-101": {
+   "file": "opendua/OD-101.mp3",
+   "reciter": "jumah",
+   "bytes": 1189592,
+   "sha256": "714f9574fe22768d9acc2fe8872220f4e68b79edfda6a0e5df0f51c6cf076a19",
+   "ms": 118871
+  },
+  "OD-102": {
+   "file": "opendua/OD-102.mp3",
+   "reciter": "jumah",
+   "bytes": 263192,
+   "sha256": "94573b654228c380cfb653cf51831e828d25e61c89880c0bec5fa3d5d811c7c2",
+   "ms": 26214
+  },
+  "OD-103": {
+   "file": "opendua/OD-103.mp3",
+   "reciter": "jumah",
+   "bytes": 346952,
+   "sha256": "fd5272cd597467deb976e249479f9bb8efc744b2355fa19fd72c92ced0bcd147",
+   "ms": 34607
+  },
+  "OD-104": {
+   "file": "opendua/OD-104.mp3",
+   "reciter": "jumah",
+   "bytes": 64472,
+   "sha256": "2d5167d9db7e1002521d5226615dc4d9579223aca117a7921370ddf5e8917d4c",
+   "ms": 6352
+  },
+  "OD-105": {
+   "file": "opendua/OD-105.mp3",
+   "reciter": "jumah",
+   "bytes": 57992,
+   "sha256": "c4e2e6ea1b19cea62178832d40357bf6839a00a8b08b601b273de88e898ea43f",
+   "ms": 5698
+  },
+  "OD-108": {
+   "file": "opendua/OD-108.mp3",
+   "reciter": "jumah",
+   "bytes": 178952,
+   "sha256": "b73f58fc064f659372fef65d5feeabdbab7c32507cd5d7da8dd94de5725ef805",
+   "ms": 17786
+  },
+  "OD-112": {
+   "file": "opendua/OD-112.mp3",
+   "reciter": "jumah",
+   "bytes": 204872,
+   "sha256": "653b5cea3117a81060c290cb1fd5cc6c4d792d8a02df5e2b05bd324c12a7fdad",
+   "ms": 20382
+  },
+  "OD-113": {
+   "file": "opendua/OD-113.mp3",
+   "reciter": "jumah",
+   "bytes": 217832,
+   "sha256": "c68864cd9fe197c0e9bac8b01d2d2d9500d646bbb19074acd2370ab3fe02a142",
+   "ms": 21677
+  },
+  "OD-116": {
+   "file": "opendua/OD-116.mp3",
+   "reciter": "jumah",
+   "bytes": 477032,
+   "sha256": "5915625cbde2fefc60fa8fa6dd1b1db44dc3001612e54b8d5b3590b7d3996a57",
+   "ms": 47596
+  },
+  "OD-118": {
+   "file": "opendua/OD-118.mp3",
+   "reciter": "jumah",
+   "bytes": 475592,
+   "sha256": "d6e5591680ed3df1c5bba9dcb26c0e7d3eea5708b59cd6c95ff6b182bb62aa99",
+   "ms": 47467
+  },
+  "OD-120": {
+   "file": "opendua/OD-120.mp3",
+   "reciter": "jumah",
+   "bytes": 623192,
+   "sha256": "5f65378cce9af9443c9319357dde37f9124398f65ea75e871173396dd5bd02e4",
+   "ms": 62225
+  },
+  "OD-121": {
+   "file": "opendua/OD-121.mp3",
+   "reciter": "jumah",
+   "bytes": 204152,
+   "sha256": "c305ed04b4db27a6c5589e1864090c11f4eb49bc21ef0db81e6023dc1f8b29f7",
+   "ms": 20314
+  },
+  "OD-125": {
+   "file": "opendua/OD-125.mp3",
+   "reciter": "jumah",
+   "bytes": 93752,
+   "sha256": "46348f230a394645ec360fd2d8ef4e3f8de4a4cde6a3a011d8a2c12eed5106ef",
+   "ms": 9269
+  },
+  "OD-126": {
+   "file": "opendua/OD-126.mp3",
+   "reciter": "jumah",
+   "bytes": 133592,
+   "sha256": "6f6e465a1118c348552f5f08ef6a60421295bc182bede2e2a51934952f1ce745",
+   "ms": 13253
+  },
+  "OD-127": {
+   "file": "opendua/OD-127.mp3",
+   "reciter": "jumah",
+   "bytes": 139832,
+   "sha256": "586a0ef92269be6e62f30354c51d4bba7ff627d2789f7d676ff843ae50f4bf35",
+   "ms": 13883
+  },
+  "OD-128": {
+   "file": "opendua/OD-128.mp3",
+   "reciter": "jumah",
+   "bytes": 41672,
+   "sha256": "0f6b91e6e56c61a4bd8893197a75abf58d85813568ebc9ea9aa120380441d398",
+   "ms": 4076
+  }
+ },
+ "adhkar": {
+  "ed2f7f71c13fce997a3357cb4da11761b9e97f0f18aa4de5b72e4d823af5a803": {
+   "clips": {
+    "jumah": "OD-075"
+   },
+   "category": "أذكار الصباح",
+   "index": 0
+  },
+  "5c87b48030a99eae0f38c586811ce63d5d722e0c3600e0478bcba0649bd337d5": {
+   "clips": {
+    "jumah": "OD-079"
+   },
+   "category": "أذكار الصباح",
+   "index": 5
+  },
+  "3028ad863532422c88dade4e7d4816d199754f3b999e0a6d030d9eb5b2cf112e": {
+   "clips": {
+    "jumah": "OD-087"
+   },
+   "category": "أذكار الصباح",
+   "index": 6
+  },
+  "6236f0302a762715860575ba2cd8d4c674006f1747c7970f1368fb82cc61a5c6": {
+   "clips": {
+    "jumah": "OD-080-1"
+   },
+   "category": "أذكار الصباح",
+   "index": 7
+  },
+  "755410c13c941eba7f3e1b8ed524a219ffe72a4e1ba0561e7f915978440045d4": {
+   "clips": {
+    "jumah": "OD-081-1"
+   },
+   "category": "أذكار الصباح",
+   "index": 8
+  },
+  "3803e707b1cbbc2a8d569d42dda7999078395bcc4dd57d16572511dd75d134fc": {
+   "clips": {
+    "jumah": "OD-083"
+   },
+   "category": "أذكار الصباح",
+   "index": 9
+  },
+  "10c131f25b991a883a19d029dd06c91c09d4cb36f0537a1c8d435142733a2b54": {
+   "clips": {
+    "jumah": "OD-086"
+   },
+   "category": "أذكار الصباح",
+   "index": 10
+  },
+  "032f0ee8b52609a95c14edfcbf6d69281185c1ec5c7e3136ffbc669aefefe0c0": {
+   "clips": {
+    "jumah": "OD-078-1"
+   },
+   "category": "أذكار الصباح",
+   "index": 11
+  },
+  "4a652dcaae2e90b3a0d12aac1c885e57832c047149cf068f4feb8ef66ff1696f": {
+   "clips": {
+    "jumah": "OD-090-1"
+   },
+   "category": "أذكار الصباح",
+   "index": 12
+  },
+  "3d7fac08e3d5590a02a17f8104c700c9bae6948e9df6b18e4c2ebef6b973f5d0": {
+   "clips": {
+    "jumah": "OD-084"
+   },
+   "category": "أذكار الصباح",
+   "index": 16
+  },
+  "68a280bc6e189159791b12c3e0a30666213131eed76fe29dc63d67af4b0350d1": {
+   "clips": {
+    "jumah": "OD-089-1"
+   },
+   "category": "أذكار الصباح",
+   "index": 18
+  },
+  "bfd827bedd6bcbb822210bc9071561eb3d791912b84c720b1fde5749c20a52f2": {
+   "clips": {
+    "jumah": "OD-085"
+   },
+   "category": "أذكار الصباح",
+   "index": 19
+  },
+  "69cb8d30aad6b260e0d5c49882e634cfad3c5fb3e0b2406bdae3bc0918926d0c": {
+   "clips": {
+    "jumah": "OD-097"
+   },
+   "category": "أذكار الصباح",
+   "index": 20
+  },
+  "accd21d03ba9468c485ca347377213a244bf49d194790da5316f6bcaa6f06b38": {
+   "clips": {
+    "jumah": "OD-073"
+   },
+   "category": "أذكار الصباح",
+   "index": 26
+  },
+  "b31dffd687acb1f53e3164784ab0b237eabb50cce5cd6ee1610f5ad56a6a9628": {
+   "clips": {
+    "jumah": "OD-091"
+   },
+   "category": "أذكار الصباح",
+   "index": 29
+  },
+  "51a33696cab5d324519d8c23538b3d5559809bf28da7b2a5c41d179527b5c0eb": {
+   "clips": {
+    "jumah": "OD-096"
+   },
+   "category": "أذكار الصباح",
+   "index": 30
+  },
+  "dd773b70e09c5a7c0861fb6f8522d4b6b2ab0b9e036836d4ca039ce54df2d0e6": {
+   "clips": {
+    "jumah": "OD-080-2"
+   },
+   "category": "أذكار المساء",
+   "index": 39
+  },
+  "aa0be0a36db6bbe0c9b59b84a8c1ac20eab84e1a9906803bae9f0adceaa3f770": {
+   "clips": {
+    "jumah": "OD-081-2"
+   },
+   "category": "أذكار المساء",
+   "index": 40
+  },
+  "24d88cbf40c608df3479fe8fa871196cd6d68f91cd98a0f882026c8c33e5bef4": {
+   "clips": {
+    "jumah": "OD-078-2"
+   },
+   "category": "أذكار المساء",
+   "index": 43
+  },
+  "68d580cbfd0e5cd04f8b2bd65ec923400339078a37f104e5198e0e73b749aa85": {
+   "clips": {
+    "jumah": "OD-090-2"
+   },
+   "category": "أذكار المساء",
+   "index": 44
+  },
+  "429a804051559fa494300242e89ea9a8673e0e84decc672d27ab8a8abfeb2ea0": {
+   "clips": {
+    "jumah": "OD-089-2"
+   },
+   "category": "أذكار المساء",
+   "index": 50
+  },
+  "f2bf8f3ab5fc4eb4f3f00f31176e81c4edbe2d8190e3c1565ca32ac6b831d7e2": {
+   "clips": {
+    "jumah": "OD-001"
+   },
+   "category": "أذكار الاستيقاظ من النوم",
+   "index": 61
+  },
+  "45bc51a8b3daec0b2a77f02931a0a590efad470cc3e6437c358e96dd551a5286": {
+   "clips": {
+    "jumah": "OD-002"
+   },
+   "category": "أذكار الاستيقاظ من النوم",
+   "index": 62
+  },
+  "e08bfad61562f5c38c2eede77a11a98795c63be551cc3fd5da47d010a6c8d13b": {
+   "clips": {
+    "jumah": "OD-003"
+   },
+   "category": "أذكار الاستيقاظ من النوم",
+   "index": 63
+  },
+  "b357f8a00575092e4c75c445483e52462718f2be8b90200fa1e3ceff53977c09": {
+   "clips": {
+    "jumah": "OD-006"
+   },
+   "category": "دعاء لبس الثوب الجديد",
+   "index": 66
+  },
+  "65eb082262a64183c3f4477f48fe58cdb4747e4c34cc221738c2df307215abc5": {
+   "clips": {
+    "jumah": "OD-007"
+   },
+   "category": "دعاء لبس الثوب الجديد",
+   "index": 67
+  },
+  "f7e64584ee643952f1f64a29cdd216f1573b1cfd93afe8314b73051d21c42158": {
+   "clips": {
+    "jumah": "OD-008"
+   },
+   "category": "دعاء لبس الثوب الجديد",
+   "index": 68
+  },
+  "be368cf3b4c9dffccdb83cd47067b7f109a433e1a6ce9fcedfcf8a2fe469b972": {
+   "clips": {
+    "jumah": "OD-009"
+   },
+   "category": "ما يقول إذا وضع الثوب",
+   "index": 69
+  },
+  "4ca5eb567b1cf788d095533f92fb22e7c0e6b5f85d94f591395609ffa5d74cfe": {
+   "clips": {
+    "jumah": "OD-010"
+   },
+   "category": "دعاء دخول الخلاء - الحمام",
+   "index": 70
+  },
+  "6ffc03f5d829688177c2963b7e5628d774b642c86ecfd95f8bd96f722712fd2e": {
+   "clips": {
+    "jumah": "OD-011"
+   },
+   "category": "دعاء الخروج من الخلاء - الحمام",
+   "index": 71
+  },
+  "c77f4666b77b1312f8cbf3d85f4f8ca7bc1c36b5a36ba949af7e005f894d9837": {
+   "clips": {
+    "jumah": "OD-013"
+   },
+   "category": "الذكر بعد الفراغ من الوضوء",
+   "index": 73
+  },
+  "50227ea4ddc4e98f890e58fdbb95c9dc76e360f338739f894e4baf652c756010": {
+   "clips": {
+    "jumah": "OD-014"
+   },
+   "category": "الذكر بعد الفراغ من الوضوء",
+   "index": 74
+  },
+  "68bb0299de74528aa72b05a559277cb4e0b52b982313e4dbea3e182b9f136c15": {
+   "clips": {
+    "jumah": "OD-015"
+   },
+   "category": "الذكر بعد الفراغ من الوضوء",
+   "index": 75
+  },
+  "e8edaabf51cc9270f50b326807c43a23371b891447129674b36129b54e7112c1": {
+   "clips": {
+    "jumah": "OD-016"
+   },
+   "category": "الذكر عند الخروج من المنزل",
+   "index": 76
+  },
+  "d214cfa7791032f29492db51a49313d47fa1d03ebfb57e526b127d6a1760c390": {
+   "clips": {
+    "jumah": "OD-017"
+   },
+   "category": "الذكر عند الخروج من المنزل",
+   "index": 77
+  },
+  "05e7cbcb646d44e389b0f4e3a52a594ad8cdf36c2f6c451a114200ec05d47701": {
+   "clips": {
+    "jumah": "OD-020"
+   },
+   "category": "دعاء دخول المسجد",
+   "index": 80
+  },
+  "a95db522c7315d58de02351daf76433a107dbac8826e9b82d38fc118a46fa13a": {
+   "clips": {
+    "jumah": "OD-021"
+   },
+   "category": "دعاء الخروج من المسجد",
+   "index": 81
+  },
+  "39b21ba113fb58c2c4adf76b9c20a8cd54629d003ab3c03968ce0a81fd2a9ae2": {
+   "clips": {
+    "jumah": "OD-027"
+   },
+   "category": "دعاء الاستفتاح",
+   "index": 87
+  },
+  "947da9b9a969f51c0ba94e6b525cf394b52a46aa12d1785b2936e5250fe42f11": {
+   "clips": {
+    "jumah": "OD-028"
+   },
+   "category": "دعاء الاستفتاح",
+   "index": 88
+  },
+  "28aa9949971f6a1a4c99fe187d11abad04883ec30cbc2d23ee712075fb2143d2": {
+   "clips": {
+    "jumah": "OD-030"
+   },
+   "category": "دعاء الاستفتاح",
+   "index": 90
+  },
+  "1d3c81d704e89b7f6818e2bf8854285c19e63b486a7b19c83e477db67b6c2c98": {
+   "clips": {
+    "jumah": "OD-034"
+   },
+   "category": "دعاء الركوع",
+   "index": 94
+  },
+  "194c4a8700593badbc22b450a557c0907ed067868f45ca3ff13f1f71c2dc6789": {
+   "clips": {
+    "jumah": "OD-035"
+   },
+   "category": "دعاء الركوع",
+   "index": 95
+  },
+  "0b76686a6951cdbd2ad017531fb9cb34f108e23cf227fc58ed93ce5f5390fdc1": {
+   "clips": {
+    "jumah": "OD-037"
+   },
+   "category": "دعاء الركوع",
+   "index": 97
+  },
+  "de5150d6ac3b2aeeaed94d8daf6b04a2c0d3ff2897096ddbdaf80d4c1db04e6c": {
+   "clips": {
+    "jumah": "OD-038"
+   },
+   "category": "دعاء الرفع من الركوع",
+   "index": 98
+  },
+  "ee21bf1590962585b731bf71aab02b0502b1e17e14eaae03965830dd05322c31": {
+   "clips": {
+    "jumah": "OD-039"
+   },
+   "category": "دعاء الرفع من الركوع",
+   "index": 99
+  },
+  "5a3428679c33e7c773b806f50fe977d036679d0dd0fe8d127bb5f06ad6cd4733": {
+   "clips": {
+    "jumah": "OD-040"
+   },
+   "category": "دعاء الرفع من الركوع",
+   "index": 100
+  },
+  "204a830ee7fecd054b079fe2cc7d97b1a498154eb3e64835b89c4f62197e4003": {
+   "clips": {
+    "jumah": "OD-035"
+   },
+   "category": "دعاء السجود",
+   "index": 103
+  },
+  "3c153c95f4b6193795dc288ebc9e08f162bf72c7c18ed0448ba55d432c1b2e5d": {
+   "clips": {
+    "jumah": "OD-044"
+   },
+   "category": "دعاء السجود",
+   "index": 104
+  },
+  "5f5c5c91b82c1362256a99b399b79ae62f1c138d34403eda100da36868535c8e": {
+   "clips": {
+    "jumah": "OD-046"
+   },
+   "category": "دعاء السجود",
+   "index": 106
+  },
+  "f01e8efd3a3021d56535d547a6bb0c9fd47bdbaef5c885f1722c83d3f2791a9f": {
+   "clips": {
+    "jumah": "OD-047"
+   },
+   "category": "دعاء السجود",
+   "index": 107
+  },
+  "f8bb7b0f636453d01ee03029bc48908bb96ed70152bdb644994549638984774e": {
+   "clips": {
+    "jumah": "OD-048"
+   },
+   "category": "دعاء الجلسة بين السجدتين",
+   "index": 108
+  },
+  "d2199bc4fa17b0fc77a088cc4ee5293836891287255c2f6dc3d8ff41e26b6e55": {
+   "clips": {
+    "jumah": "OD-049"
+   },
+   "category": "دعاء الجلسة بين السجدتين",
+   "index": 109
+  },
+  "053f60cf9b9feda1b86630d23f7ef8765fbdcb1a467d4a5cb7b5842a2adc219e": {
+   "clips": {
+    "jumah": "OD-051"
+   },
+   "category": "دعاء سجود التلاوة",
+   "index": 111
+  },
+  "ad1460e0f7c74f2c33787fbcc7ac2d67b7395b8aa07b20dd3fcf4d59635bce5b": {
+   "clips": {
+    "jumah": "OD-052"
+   },
+   "category": "التشهد",
+   "index": 112
+  },
+  "f855e61288a209b3d49519ab52bd5737ec8074d5a3a0fb12dab7b196a038b106": {
+   "clips": {
+    "jumah": "OD-053"
+   },
+   "category": "الصلاة على النبي بعد التشهد",
+   "index": 113
+  },
+  "4838a952ef87c297f796ae3f5b0136572d3d7340de17f24b0f452b27f8b32407": {
+   "clips": {
+    "jumah": "OD-054"
+   },
+   "category": "الصلاة على النبي بعد التشهد",
+   "index": 114
+  },
+  "6707e8958af7ca09ff5a36ffa2293f7cec79bb4acee5dafb05e31a3f8f78c172": {
+   "clips": {
+    "jumah": "OD-055"
+   },
+   "category": "الدعاء بعد التشهد الأخير قبل السلام",
+   "index": 115
+  },
+  "2ae7943fbb3c0f409003dfd3d92318cd3bb3e7a3ce744ed350d5d187f2748b41": {
+   "clips": {
+    "jumah": "OD-056"
+   },
+   "category": "الدعاء بعد التشهد الأخير قبل السلام",
+   "index": 116
+  },
+  "2e21b254214102e01ae0a7c577fbe5f6abfb75309b785e1b1edd70643d6ab262": {
+   "clips": {
+    "jumah": "OD-057"
+   },
+   "category": "الدعاء بعد التشهد الأخير قبل السلام",
+   "index": 117
+  },
+  "f42b61f8351a9976381569e0da88758ea1dc674d5b10bed670abcf989f7adcd5": {
+   "clips": {
+    "jumah": "OD-058"
+   },
+   "category": "الدعاء بعد التشهد الأخير قبل السلام",
+   "index": 118
+  },
+  "5d57bad5cecfb5f3bcf011c881a44f4fa83af10debfd436b878c0bc3cf160ac7": {
+   "clips": {
+    "jumah": "OD-059"
+   },
+   "category": "الدعاء بعد التشهد الأخير قبل السلام",
+   "index": 119
+  },
+  "0329b196c1d1d5edf0f036d5e65a95240a2c1ad380e5d49fec27d099ecc8af00": {
+   "clips": {
+    "jumah": "OD-060"
+   },
+   "category": "الدعاء بعد التشهد الأخير قبل السلام",
+   "index": 120
+  },
+  "bbbea69c2455b2e21531911c63b7312d8486dd7ea318ae53a3b9f58a8b577791": {
+   "clips": {
+    "jumah": "OD-061"
+   },
+   "category": "الدعاء بعد التشهد الأخير قبل السلام",
+   "index": 121
+  },
+  "d9f969e3c13e73afc60257459563df5c8f0899fb52cd4a12f9fbf86db870cf8d": {
+   "clips": {
+    "jumah": "OD-062"
+   },
+   "category": "الدعاء بعد التشهد الأخير قبل السلام",
+   "index": 122
+  },
+  "0c061dae1cf8743e18ca80ed7c9060dfdfe9ed214e68c75d58506350b64a7867": {
+   "clips": {
+    "jumah": "OD-063"
+   },
+   "category": "الدعاء بعد التشهد الأخير قبل السلام",
+   "index": 123
+  },
+  "8a0ddcddc5ada471c4523af093d5846a48f4d9dd1f762fe2a0f9b5fbccde8533": {
+   "clips": {
+    "jumah": "OD-064"
+   },
+   "category": "الدعاء بعد التشهد الأخير قبل السلام",
+   "index": 124
+  },
+  "dfed3fef681564434bfe90bd1abe35a8893f433b66ad1511074262174acbb2cd": {
+   "clips": {
+    "jumah": "OD-067"
+   },
+   "category": "الأذكار بعد السلام من الصلاة",
+   "index": 127
+  },
+  "8440ad3dd132497117b1e05c8602e33a939d8a0611f6eab353be7ed06c7a708c": {
+   "clips": {
+    "jumah": "OD-069"
+   },
+   "category": "الأذكار بعد السلام من الصلاة",
+   "index": 129
+  },
+  "5595a1871aa0e8b1db5761b04d3440d97705b8764160bf4c3dbf8c4f3cc48674": {
+   "clips": {
+    "jumah": "OD-070"
+   },
+   "category": "الأذكار بعد السلام من الصلاة",
+   "index": 130
+  },
+  "a75b922857426689968eec65ac73f4337682035f2a618dd06cbfa0b56c044481": {
+   "clips": {
+    "jumah": "OD-071"
+   },
+   "category": "الأذكار بعد السلام من الصلاة",
+   "index": 131
+  },
+  "7218a1d2275e7f4c2aee94b34da7f6bc93f931b5c8b694384f24fa58c46a642a": {
+   "clips": {
+    "jumah": "OD-073"
+   },
+   "category": "الأذكار بعد السلام من الصلاة",
+   "index": 133
+  },
+  "9471e96b56349d2633c8312670c52e3f72eba1f52c148e601e9434a9f6df0172": {
+   "clips": {
+    "jumah": "OD-071"
+   },
+   "category": "أذكار النوم",
+   "index": 136
+  },
+  "59eed52b80fd74adae63e134ea5001b53aa099dc2864afa7e2aefeae9f03f5f8": {
+   "clips": {
+    "jumah": "OD-101"
+   },
+   "category": "أذكار النوم",
+   "index": 137
+  },
+  "a1778b46682d1d19c5a9b81a629bf7159ae164e83dd7d5573b00b8c5cca8fe9d": {
+   "clips": {
+    "jumah": "OD-102"
+   },
+   "category": "أذكار النوم",
+   "index": 138
+  },
+  "c0becffb7b3709e3462dd934880044c5dff61f3f21c0f2a6302e02bf1afff26f": {
+   "clips": {
+    "jumah": "OD-103"
+   },
+   "category": "أذكار النوم",
+   "index": 139
+  },
+  "dffa5a100683781d2c422d043ac9b191f060eab8e92b42e91961f35cd48a0116": {
+   "clips": {
+    "jumah": "OD-104"
+   },
+   "category": "أذكار النوم",
+   "index": 140
+  },
+  "1017ddb21de291e939c786b2b101afbd9902a9c5ab2c289cfa1736c8601c4b99": {
+   "clips": {
+    "jumah": "OD-105"
+   },
+   "category": "أذكار النوم",
+   "index": 141
+  },
+  "deec9e3714d80179b1c889fcd795ff8e227d35be4c7e9f2efac89a3a964a91f5": {
+   "clips": {
+    "jumah": "OD-108"
+   },
+   "category": "أذكار النوم",
+   "index": 144
+  },
+  "9d8e9039e200ef94ca33495b55b2ec5d2e7b934b9d3c0c519c825c3c2fdf8524": {
+   "clips": {
+    "jumah": "OD-085"
+   },
+   "category": "أذكار النوم",
+   "index": 145
+  },
+  "67691cceccd9e5d76ec7e9c07e1b646f38a35046382be05db26894884e6f2e3a": {
+   "clips": {
+    "jumah": "OD-112"
+   },
+   "category": "الدعاء إذا تقلب في الليل",
+   "index": 148
+  },
+  "0eff15c36409b2d4f16edf0ff5688fa89b9e9e821e79d8c0ba42dd822d071af0": {
+   "clips": {
+    "jumah": "OD-113"
+   },
+   "category": "دعاء الفزع في النوم و من بلي بالوحشة",
+   "index": 149
+  },
+  "97b3456ad9270ad028493e0a80a1ba874d2da7b489e0e4412a2a7411719a5562": {
+   "clips": {
+    "jumah": "OD-116"
+   },
+   "category": "دعاء قنوت الوتر",
+   "index": 152
+  },
+  "ad21c083945135fd355fe85d9b71405db2f363c073d9ef46843f9d7db16ac9f8": {
+   "clips": {
+    "jumah": "OD-047"
+   },
+   "category": "دعاء قنوت الوتر",
+   "index": 153
+  },
+  "9d0d985ed16fec4bcfcc3ba764dda77000d7a0c472e1839a59f21aabe5ee74ae": {
+   "clips": {
+    "jumah": "OD-118"
+   },
+   "category": "دعاء قنوت الوتر",
+   "index": 154
+  },
+  "9334db4403b28b949b6efb68bc4505d05f8a5a854560a0e4579a71d0c5dd3ebb": {
+   "clips": {
+    "jumah": "OD-120"
+   },
+   "category": "دعاء الهم والحزن",
+   "index": 156
+  },
+  "a02d08dc62d208dc1035f06bee910a3cc0daefcc27b5c8a1a1d23864bf9ba160": {
+   "clips": {
+    "jumah": "OD-121"
+   },
+   "category": "دعاء الهم والحزن",
+   "index": 157
+  },
+  "58989d504da6455f1a8cd8bc987cc520db5a710cc6047ec2db8ee10e0977af24": {
+   "clips": {
+    "jumah": "OD-125"
+   },
+   "category": "دعاء الكرب",
+   "index": 161
+  },
+  "8ef2a25e7d2a85c2a707c7978d772fb71ae7d5f232734b2c6f6bd74bbf21627c": {
+   "clips": {
+    "jumah": "OD-126"
+   },
+   "category": "دعاء لقاء العدو و ذي السلطان",
+   "index": 162
+  },
+  "5f3d6be332c45242e3061c66ee06376965894700b3df1161e852afea0327302e": {
+   "clips": {
+    "jumah": "OD-127"
+   },
+   "category": "دعاء لقاء العدو و ذي السلطان",
+   "index": 163
+  },
+  "3d66f1a8230c1241f55277c47edeb26f8a3dd0a6aa25e6c128c40a3a227ca7be": {
+   "clips": {
+    "jumah": "OD-128"
+   },
+   "category": "دعاء لقاء العدو و ذي السلطان",
+   "index": 164
+  },
+  "3c0472984f1b8b123d9f128ee025f341d416615bf5b59da9f5abfc43ff46aec6": {
+   "clips": {
+    "jumah": "OD-015"
+   },
+   "category": "كفارة اﻟﻤﺠلس",
+   "index": 232
+  },
+  "af8aeb4b4d4e79e54f8fe3482347541e9e8091936a0db14719797555721ecea6": {
+   "clips": {
+    "jumah": "OD-009"
+   },
+   "category": "الدعاء إذا تعس المركوب",
+   "index": 246
+  },
+  "3436e9474288718b41e8a45e56ac07e506ff363ad028f33d64e8592fd2fb789d": {
+   "clips": {
+    "jumah": "OD-097"
+   },
+   "category": "الدعاء إذا نزل مترلا في سفر أو غيره",
+   "index": 252
+  },
+  "bf7be576e3a0de511b0f6b69268a44202a2727ad3d6a56594f96dc1afe233cef": {
+   "clips": {
+    "jumah": "OD-071"
+   },
+   "category": "الرُّقية الشرعية من القرآن الكريم",
+   "index": 306
+  },
+  "b16a7b8140c9209e7992e6ffed0c74735cc778a25aa798b3f32c4a27fdfc3ef8": {
+   "clips": {
+    "jumah": "OD-097"
+   },
+   "category": "الرُّقية الشرعية من السنة النبوية",
+   "index": 315
+  },
+  "b2181a50bc90720583370e680abb9b878418ddd7cfcd1298b941ef4627f78059": {
+   "clips": {
+    "jumah": "OD-113"
+   },
+   "category": "الرُّقية الشرعية من السنة النبوية",
+   "index": 327
+  }
+ }
+}
