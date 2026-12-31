@@ -9,6 +9,7 @@
     "en": "Muhammad Jumah"
    },
    "credit": "Recitation by Muhammad Jumah for OpenDua",
+   "creditAr": "بصوت محمد جمعة، من مشروع OpenDua",
    "license": "CC BY 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
    "source": "https://opendua.org/licence/audio"
@@ -2235,6 +2236,13 @@
    },
    "category": "أذكار المساء",
    "index": 46
+  },
+  "501811bfa81b302ab982d91a226d559b02851723085df25c6514f990e443cd8f": {
+   "clips": {
+    "jumah": "OD-075"
+   },
+   "category": "أذكار الصباح",
+   "index": 0
   }
  }
 }
