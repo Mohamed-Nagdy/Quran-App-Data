@@ -4,4 +4,4 @@
 
 ## opendua/
 Recitation by Muhammad Jumah for OpenDua. Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source and terms: https://opendua.org/licence/audio
-The files are unchanged from OpenDua audio release v0.0.3. OpenDua does not endorse any app that uses them.
+The files are from OpenDua audio release v0.0.3, unchanged except OD-070-a, -b, -c and OD-082-a, which are cut from OD-070 and OD-082 without re-encoding. OpenDua does not endorse any app that uses them.
