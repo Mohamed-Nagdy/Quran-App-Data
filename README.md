@@ -6,7 +6,7 @@
 
 **English** · [العربية](README.ar.md)
 
-<img src="quran_images_new_2/3.png" alt="Mushaf page 3, brown frame" width="230">&nbsp;&nbsp;<img src="quran_images_new/image_Page3.png" alt="Mushaf page 3, green frame" width="230">
+<img src="quran_images_new_2/3.png" alt="Mushaf page 3, brown frame" width="45%">&nbsp;&nbsp;<img src="quran_images_new/image_Page3.png" alt="Mushaf page 3, green frame" width="45%">
 
 </div>
 
@@ -14,19 +14,19 @@ Every file can be downloaded on its own over HTTPS. No key, no sign-up, no serve
 
 ## Contents
 
-| Data | What is inside | Folder or file | Size |
-|---|---|---|---|
-| [Quran text](#quran-text-and-metadata) | 114 suras, one file each | `Quran Suras/` | 1.5 MB |
-| [Quran metadata](#quran-text-and-metadata) | Suras, juz, pages, rub, manzil, ruku, sajda | `quran_metadata/` | < 1 MB |
-| [Mushaf pages](#mushaf-page-images) | Three sets of PNG page images | `quran_images*/` | 42–297 MB per set |
-| [Tafsir and translations](#tafsir-and-translations) | 39 books, ayah by ayah | `Tafaseer/` | 219 MB |
-| [QuranEnc translations](#quranenc-translations) | 10 translations with footnotes | `Tafaseer/quranenc/` | 5 MB |
-| [Hadith books](#hadith-books) | 9 books, 62,169 records | `Hadith Books Json/` | 221 MB |
-| [Hadith explanations](#hadith-explanations) | HadeethEnc, 9 languages | `AppContent/v1/sharh/` | 10 MB |
-| [Quizzes](#quizzes-and-translated-adhkar) | 3,509 questions, 13 languages | `AppContent/v1/quiz/` | |
-| [Translated adhkar](#quizzes-and-translated-adhkar) | 338 adhkar and duas, 13 languages | `AppContent/v1/azkar/` | |
-| [Recited adhkar](#recited-adhkar-audio) | MP3 clips, 3 reciters | `AppContent/v1/audio/azkar/` | 44 MB |
-| [Adhkar and names](#adhkar-and-names) | 337 adhkar, names of Allah, names of the Prophet ﷺ | `*.json` | < 1 MB |
+| Data | What is inside | Size |
+|---|---|---|
+| [Quran text](#quran-text-and-metadata) | 114 suras, one file each | 1.5 MB |
+| [Quran metadata](#quran-text-and-metadata) | Suras, juz, pages, rub, manzil, ruku, sajda | < 1 MB |
+| [Mushaf pages](#mushaf-page-images) | Three sets of PNG page images | 42–297 MB per set |
+| [Tafsir and translations](#tafsir-and-translations) | 39 books, ayah by ayah | 219 MB |
+| [QuranEnc translations](#quranenc-translations) | 10 translations with footnotes | 5 MB |
+| [Hadith books](#hadith-books) | 9 books, 62,169 records | 221 MB |
+| [Hadith explanations](#hadith-explanations) | HadeethEnc, 9 languages | 10 MB |
+| [Quizzes](#quizzes-and-translated-adhkar) | 3,509 questions, 13 languages | |
+| [Translated adhkar](#quizzes-and-translated-adhkar) | 338 adhkar and duas, 13 languages | |
+| [Recited adhkar](#recited-adhkar-audio) | MP3 clips, 3 reciters | 44 MB |
+| [Adhkar and names](#adhkar-and-names) | 337 adhkar, names of Allah, names of the Prophet ﷺ | < 1 MB |
 
 ## Quick start
 
@@ -63,11 +63,13 @@ git sparse-checkout set AppContent quran_metadata
 
 ## Mushaf page images
 
-| Folder | File names | Images | Pixels |
-|---|---|---|---|
-| `quran_images/` | `1.png` … `604.png` | 604 | 1024×1656, transparent background |
-| `quran_images_new/` | `image_Page1.png` … `image_Page622.png` | 622: the 604 pages, then the closing pages | 562×804 (some 562×882) |
-| `quran_images_new_2/` | `1.png` … `604.png` | 604 | 456×672 |
+| Folder | Images | Pixels |
+|---|---|---|
+| `quran_images/` | 604 | 1024×1656, transparent |
+| `quran_images_new/` | 622: the 604 pages, then the closing pages | 562×804 (some 562×882) |
+| `quran_images_new_2/` | 604 | 456×672 |
+
+File names are `1.png`, `2.png`, …, except in `quran_images_new/`: `image_Page1.png`, …
 
 The closing pages in `quran_images_new/` state that rights to that print are reserved by the King Fahd Complex for the Printing of the Holy Quran. Check the rights holder's terms before you republish page images.
 
@@ -119,11 +121,11 @@ Translations were prepared with AI assistance and read twice; they do not replac
 [`manifest.json`](AppContent/v1/audio/azkar/manifest.json) lists every clip (file, reciter, size, SHA-256, length in ms) and links each dhikr to its clips. The key of a dhikr is the SHA-256 of its Arabic text.
 
 <!-- audio-counts: update this table and the total line from manifest.json when clips are added -->
-| Reciter | Folder | Clips | Adhkar covered | Source | Licence |
-|---|---|---:|---:|---|---|
-| Muhammad Jumah | `opendua/` | 152 | 166 | [OpenDua](https://opendua.org/licence/audio) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Faris Abbad | `faris/` | 27 | 28 | [IslamHouse](https://islamhouse.com/ar/audios/289563/) | By permission only |
-| Hamad Al-Duraihim | `duraihim/` | 18 | 18 | [IslamHouse](https://islamhouse.com/ar/audios/263352/) | By permission only |
+| Reciter and source | Clips | Adhkar | Licence |
+|---|---:|---:|---|
+| [Muhammad Jumah](https://opendua.org/licence/audio) | 152 | 166 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Faris Abbad](https://islamhouse.com/ar/audios/289563/) | 27 | 28 | By permission only |
+| [Hamad Al-Duraihim](https://islamhouse.com/ar/audios/263352/) | 18 | 18 | By permission only |
 
 197 clips covering 190 adhkar.
 <!-- /audio-counts -->
