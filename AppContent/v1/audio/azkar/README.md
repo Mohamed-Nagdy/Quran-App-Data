@@ -10,3 +10,8 @@ The files are from OpenDua audio release v0.0.3, unchanged except OD-070-a, -b, 
 «حصن المسلم، بصوت فارس عباد. المصدر: IslamHouse.com»: https://islamhouse.com/ar/audios/289563/
 Used with IslamHouse.com's written permission for free apps. No open licence.
 Cut from the chapter recordings without re-encoding.
+
+## duraihim/
+«حصن المسلم، بصوت حمد الدريهم. المصدر: IslamHouse.com»: https://islamhouse.com/ar/audios/263352/
+Used with IslamHouse.com's written permission for free apps. No open licence.
+Cut from the complete recording without re-encoding.
