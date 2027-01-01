@@ -25,6 +25,13 @@
   }
  },
  "clips": {
+  "FA-01-00218-01347": {
+   "file": "faris/FA-01-00218-01347.mp3",
+   "reciter": "abbad",
+   "bytes": 91129,
+   "sha256": "ef6e2f74200986b0edb3983bb9ae24059bea1d5b97ae7bec488d6f684bf825cb",
+   "ms": 11311
+  },
   "FA-07-00350-01451": {
    "file": "faris/FA-07-00350-01451.mp3",
    "reciter": "abbad",
@@ -53,6 +60,20 @@
    "sha256": "cbf09ee253ecb4ad0665c5dfc78d52f8a02ae98cd5d645295cbc9da3f7390537",
    "ms": 15699
   },
+  "FA-11-09203-11659": {
+   "file": "faris/FA-11-09203-11659.mp3",
+   "reciter": "abbad",
+   "bytes": 197284,
+   "sha256": "eb1878316f4f1b87a4346d3d75b1767fd223993d0b61d0056431a42a3cc8d505",
+   "ms": 24581
+  },
+  "FA-11-09441-11659": {
+   "file": "faris/FA-11-09441-11659.mp3",
+   "reciter": "abbad",
+   "bytes": 178267,
+   "sha256": "dca28b5a3fe8b5d8339629a31247f5d016774238b35c6b2b0b050b6f52c5ece9",
+   "ms": 22204
+  },
   "FA-11-27674-28475": {
    "file": "faris/FA-11-27674-28475.mp3",
    "reciter": "abbad",
@@ -74,12 +95,40 @@
    "sha256": "0b78f49e3eec2a30d1dacefaff3bf4cdc8a63782c11811155db92db15f995b1a",
    "ms": 18886
   },
+  "FA-12-00387-05635": {
+   "file": "faris/FA-12-00387-05635.mp3",
+   "reciter": "abbad",
+   "bytes": 420666,
+   "sha256": "176df5f83f6cd86ab2f0b31e765d8de703339eb43a418e0831b16e184d45b375",
+   "ms": 52506
+  },
   "FA-12-18247-20430": {
    "file": "faris/FA-12-18247-20430.mp3",
    "reciter": "abbad",
    "bytes": 175324,
    "sha256": "2c3d2ac630a99627989816702c94f6134282eab8626c01e83db9ea80f7cb8884",
    "ms": 21838
+  },
+  "FA-14-00393-02207": {
+   "file": "faris/FA-14-00393-02207.mp3",
+   "reciter": "abbad",
+   "bytes": 145908,
+   "sha256": "395ac23719a270cb6abc3641cc86105f57d711879ebab39c0cfa9c6220b77577",
+   "ms": 18155
+  },
+  "FA-17-10742-12335": {
+   "file": "faris/FA-17-10742-12335.mp3",
+   "reciter": "abbad",
+   "bytes": 128104,
+   "sha256": "814ca1085481d512e7d374c193fbb28fb773012a11bb151640deeff9b9fa581b",
+   "ms": 15934
+  },
+  "FA-22-01587-03448": {
+   "file": "faris/FA-22-01587-03448.mp3",
+   "reciter": "abbad",
+   "bytes": 149626,
+   "sha256": "5b8fea75da2c65318cbcb9f2c06001e0b7a2b46d6192386699ebebb5113a4e93",
+   "ms": 18625
   },
   "FA-24-00256-01588": {
    "file": "faris/FA-24-00256-01588.mp3",
@@ -102,6 +151,13 @@
    "sha256": "f9bbf5aea1c1c5be7138b9a79c8d4601403daab01e2f905090cbfce931cd1026",
    "ms": 33541
   },
+  "FA-31-00169-01464": {
+   "file": "faris/FA-31-00169-01464.mp3",
+   "reciter": "abbad",
+   "bytes": 104493,
+   "sha256": "db5afcb7ac11c9684d4fb5a41a24da01e23cbb9d4056fd6df0e6694b9c8f23f1",
+   "ms": 12982
+  },
   "FA-34-00188-02374": {
    "file": "faris/FA-34-00188-02374.mp3",
    "reciter": "abbad",
@@ -109,12 +165,26 @@
    "sha256": "1b82c91afa6e4a11c1fd7e1c001120fcaec2ecb47450b92216a87299ed4f1fbc",
    "ms": 21890
   },
+  "FA-40-00268-03709": {
+   "file": "faris/FA-40-00268-03709.mp3",
+   "reciter": "abbad",
+   "bytes": 276079,
+   "sha256": "fafa034e259c80ebd8b6e06154d955b2cb120cd3cad3d55ae791d99445711d0f",
+   "ms": 34429
+  },
   "FA-41-00173-03015": {
    "file": "faris/FA-41-00173-03015.mp3",
    "reciter": "abbad",
    "bytes": 227993,
    "sha256": "e0b70b55bf9e86b3b2044c030ac7d63d57f1badd084cab33a5a731a01df9e693",
    "ms": 28421
+  },
+  "FA-42-00229-00917": {
+   "file": "faris/FA-42-00229-00917.mp3",
+   "reciter": "abbad",
+   "bytes": 55803,
+   "sha256": "04df41ec95b2eafbe0f9848303017331ffc3a0bf66a9cf266710a8d0b6a769ab",
+   "ms": 6896
   },
   "FA-43-01026-01936": {
    "file": "faris/FA-43-01026-01936.mp3",
@@ -1826,7 +1896,8 @@
   },
   "0eff15c36409b2d4f16edf0ff5688fa89b9e9e821e79d8c0ba42dd822d071af0": {
    "clips": {
-    "jumah": "OD-113"
+    "jumah": "OD-113",
+    "abbad": "FA-14-00393-02207"
    },
    "category": "دعاء الفزع في النوم و من بلي بالوحشة",
    "index": 149
@@ -1861,7 +1932,8 @@
   },
   "a02d08dc62d208dc1035f06bee910a3cc0daefcc27b5c8a1a1d23864bf9ba160": {
    "clips": {
-    "jumah": "OD-121"
+    "jumah": "OD-121",
+    "abbad": "FA-22-01587-03448"
    },
    "category": "دعاء الهم والحزن",
    "index": 157
@@ -2009,7 +2081,8 @@
   },
   "57505f9a0ebd48866669537a6325664a73f787c2957cb08e79639c63893dff61": {
    "clips": {
-    "jumah": "OD-169"
+    "jumah": "OD-169",
+    "abbad": "FA-31-00169-01464"
    },
    "category": "من أدعية الاستسقاء",
    "index": 205
@@ -2222,7 +2295,8 @@
   },
   "af9f8979b52a4f251b0810e58c805b9db679f1e5ec2e6ff01dd343ab27acd14c": {
    "clips": {
-    "jumah": "OD-208"
+    "jumah": "OD-208",
+    "abbad": "FA-40-00268-03709"
    },
    "category": "دعاء دخول القرية أو البلدة",
    "index": 244
@@ -2244,7 +2318,8 @@
   },
   "973b160fb34e1413c0f674067808c81933d3240426d8eab9785ae40d03bc1044": {
    "clips": {
-    "jumah": "OD-211"
+    "jumah": "OD-211",
+    "abbad": "FA-42-00229-00917"
    },
    "category": "دعاء المسافر للمقيم",
    "index": 247
@@ -2317,7 +2392,8 @@
   },
   "bf7be576e3a0de511b0f6b69268a44202a2727ad3d6a56594f96dc1afe233cef": {
    "clips": {
-    "jumah": "OD-071"
+    "jumah": "OD-071",
+    "abbad": "FA-12-00387-05635"
    },
    "category": "الرُّقية الشرعية من القرآن الكريم",
    "index": 306
@@ -2360,7 +2436,8 @@
   },
   "9d0824bbe2c0a2d08206546568f65de9e158a24971699e48bb276cd0cd9d8774": {
    "clips": {
-    "jumah": "OD-070-b"
+    "jumah": "OD-070-b",
+    "abbad": "FA-11-09203-11659"
    },
    "category": "أذكار المساء",
    "index": 34
@@ -2387,6 +2464,20 @@
    "category": "أذكار الصباح",
    "index": 0
   },
+  "74d7d2000305a45c950f0a247e3e2d5d917278611db207011629da1d4b5ec71a": {
+   "clips": {
+    "abbad": "FA-01-00218-01347"
+   },
+   "category": "أذكار الصباح",
+   "index": 28
+  },
+  "8819160e8985fcb91b92a4b79fcc29c55a0caa61959214e3bb7e431d3d5ba7d2": {
+   "clips": {
+    "abbad": "FA-17-10742-12335"
+   },
+   "category": "دعاء الكرب",
+   "index": 159
+  },
   "8f87a15eb3bae07fa869b9bfb6b2b5c26c523fe7daa3d44539b366520cd76def": {
    "clips": {
     "abbad": "FA-26-00917-02696"
@@ -2400,6 +2491,13 @@
    },
    "category": "دعاء زيارة القبور",
    "index": 201
+  },
+  "6048b17a645a59594782e90a8eea94b323478d1bf13dddb8134708c5e6add14b": {
+   "clips": {
+    "abbad": "FA-11-09441-11659"
+   },
+   "category": "الرُّقية الشرعية من القرآن الكريم",
+   "index": 310
   },
   "6411546af220c53c299628bd0691ba15352ba58c4da1c0ef2a238faa0e77773b": {
    "clips": {
