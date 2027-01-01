@@ -69,7 +69,7 @@ git sparse-checkout set AppContent quran_metadata
 ## نص القرآن وبياناته
 
 - `Quran Suras/surah_1.json` إلى `surah_114.json`: الحقول `index` و`name` و`verse` و`count` و`juz`. وفي 112 سورة تُحفظ البسملة باسم `verse_0`.
-- [`quran_metadata`](quran_metadata/README.md): السور والأجزاء والصفحات والأرباع (240) والمنازل (7) والركوعات (556) والسجدات (15). بعضها مأخوذ من [بيانات تنزيل](http://tanzil.net/docs/quran_data).
+- [`quran_metadata`](quran_metadata/README.md): السور والأجزاء والصفحات والأرباع (240) والمنازل (7) والركوعات (556) والسجدات (15). بعضها مأخوذ من [بيانات تنزيل](https://tanzil.net/docs/Quran_Metadata).
 
 ## صور المصحف
 
