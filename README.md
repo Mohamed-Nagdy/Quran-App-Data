@@ -2,7 +2,7 @@
 
 # Quran App Data
 
-**Open data for Quran, Hadith and adhkar apps: JSON files, Mushaf page images and recited adhkar.**
+**Data for Quran, Hadith and adhkar apps: JSON files, Mushaf page images and recited adhkar.**
 
 **English** · [العربية](README.ar.md)
 
@@ -23,8 +23,8 @@ Every file can be downloaded on its own over HTTPS. No key, no sign-up, no serve
 | [QuranEnc translations](#quranenc-translations) | 10 translations with footnotes | 5 MB |
 | [Hadith books](#hadith-books) | 9 books, 62,169 records | 221 MB |
 | [Hadith explanations](#hadith-explanations) | HadeethEnc, 9 languages | 10 MB |
-| [Quizzes](#quizzes-and-translated-adhkar) | 3,509 questions, 13 languages | |
-| [Translated adhkar](#quizzes-and-translated-adhkar) | 338 adhkar and duas, 13 languages | |
+| [Quizzes](#quizzes-and-translated-adhkar) | 3,509 questions, 13 languages | 13 MB |
+| [Translated adhkar](#quizzes-and-translated-adhkar) | 338 adhkar and duas, 13 languages | 2 MB |
 | [Recited adhkar](#recited-adhkar-audio) | MP3 clips, 3 reciters | 44 MB |
 | [Adhkar and names](#adhkar-and-names) | 337 adhkar, names of Allah, names of the Prophet ﷺ | < 1 MB |
 
@@ -127,7 +127,7 @@ Translations were prepared with AI assistance and read twice; they do not replac
 | [Faris Abbad](https://islamhouse.com/ar/audios/289563/) | 27 | 28 | By permission only |
 | [Hamad Al-Duraihim](https://islamhouse.com/ar/audios/263352/) | 18 | 18 | By permission only |
 
-197 clips covering 190 adhkar.
+197 clips for 190 dhikr texts. They cover 210 of the 338 adhkar in the [translated list](#quizzes-and-translated-adhkar), where some texts appear more than once.
 <!-- /audio-counts -->
 
 - **Muhammad Jumah:** you may reuse these under CC BY 4.0 with this credit: *Recitation by Muhammad Jumah for OpenDua*. A few files are cut from longer ones without re-encoding. OpenDua does not endorse any app that uses them.
