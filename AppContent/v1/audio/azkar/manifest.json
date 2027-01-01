@@ -116,6 +116,13 @@
    "sha256": "e0b70b55bf9e86b3b2044c030ac7d63d57f1badd084cab33a5a731a01df9e693",
    "ms": 28421
   },
+  "FA-43-01026-01936": {
+   "file": "faris/FA-43-01026-01936.mp3",
+   "reciter": "abbad",
+   "bytes": 73566,
+   "sha256": "ca389cf568fe51ea43e55f01b516847922bc87f5b7fb129f8026029a58175ae6",
+   "ms": 9116
+  },
   "FA-44-00264-01672": {
    "file": "faris/FA-44-00264-01672.mp3",
    "reciter": "abbad",
@@ -2251,7 +2258,8 @@
   },
   "fbcef75b09c7aeb1fcca01f50b556b5cf3e96d82f287096e27809536c5e973df": {
    "clips": {
-    "jumah": "OD-213"
+    "jumah": "OD-213",
+    "abbad": "FA-43-01026-01936"
    },
    "category": "دعاء المقيم للمسافر",
    "index": 249
