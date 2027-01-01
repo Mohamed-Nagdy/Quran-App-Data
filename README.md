@@ -59,7 +59,7 @@ git sparse-checkout set AppContent quran_metadata
 ## Quran text and metadata
 
 - [`Quran Suras/surah_1.json`](Quran%20Suras/surah_1.json) … `surah_114.json`: `index`, `name`, `verse` (`verse_1`, `verse_2`, …), `count`, `juz`. In 112 suras the basmala is stored as `verse_0`.
-- [`quran_metadata/`](quran_metadata/README.md): `surah`, `juz`, `page`, `rub` (240), `manzil` (7), `ruku` (556) and `sajda` (15). Partly based on [Tanzil metadata](http://tanzil.net/docs/quran_data); details in the folder's README.
+- [`quran_metadata/`](quran_metadata/README.md): `surah`, `juz`, `page`, `rub` (240), `manzil` (7), `ruku` (556) and `sajda` (15). Partly based on [Tanzil metadata](https://tanzil.net/docs/Quran_Metadata); details in the folder's README.
 
 ## Mushaf page images
 
