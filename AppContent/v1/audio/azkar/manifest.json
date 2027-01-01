@@ -31,6 +31,15 @@
    "credit": "Hisn al-Muslim, recited by Hamad Al-Duraihim. Source: IslamHouse.com",
    "creditAr": "حصن المسلم، بصوت حمد الدريهم. المصدر: IslamHouse.com",
    "source": "https://islamhouse.com/ar/audios/263352/"
+  },
+  "shuwaihi": {
+   "name": {
+    "ar": "سليمان الشويهي",
+    "en": "Sulaiman Al-Shuwaihi"
+   },
+   "credit": "Hisn al-Muslim, recited by Sulaiman Al-Shuwaihi. Source: IslamHouse.com",
+   "creditAr": "حصن المسلم، بصوت سليمان الشويهي. المصدر: IslamHouse.com",
+   "source": "https://islamhouse.com/ar/audios/2799103/"
   }
  },
  "clips": {
@@ -1412,6 +1421,1385 @@
    "bytes": 282497,
    "sha256": "ba6b15d2fdf6c17df86b60e55e65704822c85ceec668890b320a199790dae97b",
    "ms": 17606
+  },
+  "OD-175-277": {
+   "file": "opendua/OD-175-277.mp3",
+   "reciter": "jumah",
+   "bytes": 28206,
+   "sha256": "4c2725dc0ea0e4f2c6e3e25bafccc730b2833fc01933d713f1eecedba9914786",
+   "ms": 2784
+  },
+  "AD-293384-295423": {
+   "file": "duraihim/AD-293384-295423.mp3",
+   "reciter": "duraihim",
+   "bytes": 327220,
+   "sha256": "a882d36efa9ef1b69fa3909ed60c0a248091bbae9134adbd3b53df2905cb45a7",
+   "ms": 20401
+  },
+  "AD-237117-240091": {
+   "file": "duraihim/AD-237117-240091.mp3",
+   "reciter": "duraihim",
+   "bytes": 476848,
+   "sha256": "88a7dfc743caa8873e53f2a58b5a7fbf51dd06c61f86f4781479cca9eda157f9",
+   "ms": 29753
+  },
+  "AD-201914-205746": {
+   "file": "duraihim/AD-201914-205746.mp3",
+   "reciter": "duraihim",
+   "bytes": 614357,
+   "sha256": "b6f09816530967e0533c6e765ef6fb5717972c1077adb89499294c04fec1709d",
+   "ms": 38347
+  },
+  "AD-273006-274164": {
+   "file": "duraihim/AD-273006-274164.mp3",
+   "reciter": "duraihim",
+   "bytes": 186367,
+   "sha256": "2f5a9b7e0147d246a18d3c2e393fd7596ab86035c4671b06b1d1270d97ca32b2",
+   "ms": 11598
+  },
+  "AD-255507-257769": {
+   "file": "duraihim/AD-255507-257769.mp3",
+   "reciter": "duraihim",
+   "bytes": 363164,
+   "sha256": "25442c006152a9c4c84bd1daae80ce4816a9f5d42ed5fa318f734a1c59824360",
+   "ms": 22648
+  },
+  "AD-258314-259381": {
+   "file": "duraihim/AD-258314-259381.mp3",
+   "reciter": "duraihim",
+   "bytes": 172157,
+   "sha256": "5a4d38fea5ef8f5487cd7aff131bf74774c5b46d1609205e913d3ee70169743d",
+   "ms": 10710
+  },
+  "AD-263136-263845": {
+   "file": "duraihim/AD-263136-263845.mp3",
+   "reciter": "duraihim",
+   "bytes": 114896,
+   "sha256": "78dc58e53e54144cee9e0b01666d670e86aefdab6c1d04d35058ed002be48514",
+   "ms": 7131
+  },
+  "AD-271454-272387": {
+   "file": "duraihim/AD-271454-272387.mp3",
+   "reciter": "duraihim",
+   "bytes": 150840,
+   "sha256": "64020219953c9eb2ed3fffc7f29497d1c50d0378c97d1b82f9d3ec2bb53f27e4",
+   "ms": 9377
+  },
+  "AD-250141-251241": {
+   "file": "duraihim/AD-250141-251241.mp3",
+   "reciter": "duraihim",
+   "bytes": 177172,
+   "sha256": "3d673c8cda6ada191f05fa7c70f1533c802e2d6382b717e29474e79752765308",
+   "ms": 11023
+  },
+  "AD-259729-261203": {
+   "file": "duraihim/AD-259729-261203.mp3",
+   "reciter": "duraihim",
+   "bytes": 236940,
+   "sha256": "e66543f8b6bfe26d93cd9da034a5c750303043b3747dadacad8f10513713408d",
+   "ms": 14759
+  },
+  "AD-274551-276065": {
+   "file": "duraihim/AD-274551-276065.mp3",
+   "reciter": "duraihim",
+   "bytes": 243627,
+   "sha256": "baf2cf41329399215392e5d040da176e4a3cb6f8e4b86cd4add6c2d9b6000b14",
+   "ms": 15177
+  },
+  "AD-548734-549364": {
+   "file": "duraihim/AD-548734-549364.mp3",
+   "reciter": "duraihim",
+   "bytes": 101939,
+   "sha256": "baa938dec2bf7bb1d7749635a065b890a74b687fcd2ead3280290bc1a7fa751b",
+   "ms": 6321
+  },
+  "AD-214384-215369": {
+   "file": "duraihim/AD-214384-215369.mp3",
+   "reciter": "duraihim",
+   "bytes": 158781,
+   "sha256": "448634052f0eead576da6e816b4e335adc4ba4daea306d58571e19506c5a6d06",
+   "ms": 9874
+  },
+  "AD-010180-011433": {
+   "file": "duraihim/AD-010180-011433.mp3",
+   "reciter": "duraihim",
+   "bytes": 201414,
+   "sha256": "46e0505ff4c911b5732a1082c2f190372a34d93bb0240fbf6c054fbd88f595ec",
+   "ms": 12538
+  },
+  "AD-281184-281576": {
+   "file": "duraihim/AD-281184-281576.mp3",
+   "reciter": "duraihim",
+   "bytes": 63905,
+   "sha256": "7fe6bd5dbf442afb961c6403d3d5920ad47d1e636b99486e71528b2c26ebad98",
+   "ms": 3944
+  },
+  "AD-251613-252409": {
+   "file": "duraihim/AD-251613-252409.mp3",
+   "reciter": "duraihim",
+   "bytes": 128689,
+   "sha256": "2fd07924fc6da3419d984d071a4020b78140f537ce1fe539b9d91b8ab7c0dcc1",
+   "ms": 7993
+  },
+  "AD-084257-086665": {
+   "file": "duraihim/AD-084257-086665.mp3",
+   "reciter": "duraihim",
+   "bytes": 386569,
+   "sha256": "306683ef4f464b71f8300be76b217e7a59fadf26bfaabefdf1fb823d35e5c245",
+   "ms": 24111
+  },
+  "AD-093538-094810": {
+   "file": "duraihim/AD-093538-094810.mp3",
+   "reciter": "duraihim",
+   "bytes": 204757,
+   "sha256": "8a2255218d44cd7692e58409bfdb642b0fbdf556e50d9a8931c98a708ca4c6f4",
+   "ms": 12747
+  },
+  "AD-132160-132789": {
+   "file": "duraihim/AD-132160-132789.mp3",
+   "reciter": "duraihim",
+   "bytes": 101939,
+   "sha256": "f6781b19ae4c031e138cd6d1bc734ab8337680f744dc27868f42602bc324d8c7",
+   "ms": 6321
+  },
+  "AD-121982-122595": {
+   "file": "duraihim/AD-121982-122595.mp3",
+   "reciter": "duraihim",
+   "bytes": 99013,
+   "sha256": "4431b1454bc637db864fccd4f6a0ffd181eb020724512f61175a6a067fee0429",
+   "ms": 6138
+  },
+  "AD-136008-136867": {
+   "file": "duraihim/AD-136008-136867.mp3",
+   "reciter": "duraihim",
+   "bytes": 138720,
+   "sha256": "05a4d5f66b72b6aa6c7f9716fd61de3ed714560b15e3ebdfb5917512cb6dd3ae",
+   "ms": 8620
+  },
+  "AD-126023-126398": {
+   "file": "duraihim/AD-126023-126398.mp3",
+   "reciter": "duraihim",
+   "bytes": 60980,
+   "sha256": "0b2a0e9cb418e75be2f803f31a8654cf3ce5dda8ab43eb816b951b1c2f763a2b",
+   "ms": 3761
+  },
+  "AD-126615-127440": {
+   "file": "duraihim/AD-126615-127440.mp3",
+   "reciter": "duraihim",
+   "bytes": 133286,
+   "sha256": "f2d4344f042c81c341437bac9792bbff49de1a876073b48588f24889c3618c2b",
+   "ms": 8280
+  },
+  "AD-131410-131730": {
+   "file": "duraihim/AD-131410-131730.mp3",
+   "reciter": "duraihim",
+   "bytes": 52202,
+   "sha256": "f845d32c2338d22f0dc0da4c5ad0f2366200a189f5eb2219eedb9f4932b580b9",
+   "ms": 3213
+  },
+  "AD-133903-135892": {
+   "file": "duraihim/AD-133903-135892.mp3",
+   "reciter": "duraihim",
+   "bytes": 319696,
+   "sha256": "632167a36768a243e4e90e613ba6a2b4bc97fd88e4cf7a0990a71214f5b180ee",
+   "ms": 19931
+  },
+  "AD-136998-138402": {
+   "file": "duraihim/AD-136998-138402.mp3",
+   "reciter": "duraihim",
+   "bytes": 226073,
+   "sha256": "ed790a389ef239416c9ab83baaa6900f89a46f7c6f1f70f2ed80f8b615452322",
+   "ms": 14080
+  },
+  "AD-352945-354790": {
+   "file": "duraihim/AD-352945-354790.mp3",
+   "reciter": "duraihim",
+   "bytes": 296708,
+   "sha256": "84163fd07b111e6d5ee64878921f12ac7f51e7985bedd325580afa524293318e",
+   "ms": 18494
+  },
+  "AD-141347-141851": {
+   "file": "duraihim/AD-141347-141851.mp3",
+   "reciter": "duraihim",
+   "bytes": 81877,
+   "sha256": "ab6dd1a2dc8483bf3065fb002ebf878dba5b01148880fc91682b55477dc0a91d",
+   "ms": 5067
+  },
+  "AD-145604-147218": {
+   "file": "duraihim/AD-145604-147218.mp3",
+   "reciter": "duraihim",
+   "bytes": 259092,
+   "sha256": "4f40fa954ac02f07f044a0cb65e6e2062aa35cb06954a944bf8c715f2d60ddf2",
+   "ms": 16143
+  },
+  "AD-151712-154595": {
+   "file": "duraihim/AD-151712-154595.mp3",
+   "reciter": "duraihim",
+   "bytes": 462220,
+   "sha256": "10b07f45226159d4de799d62b9795b99a78f2cbd95d5b2a187fe886a1336545f",
+   "ms": 28839
+  },
+  "AD-154723-157193": {
+   "file": "duraihim/AD-154723-157193.mp3",
+   "reciter": "duraihim",
+   "bytes": 396600,
+   "sha256": "5c89003cb18fa6b3e9c07f5a1847cc465e8bd8ea602ae8911ae28c3a3125e555",
+   "ms": 24737
+  },
+  "AD-158088-159792": {
+   "file": "duraihim/AD-158088-159792.mp3",
+   "reciter": "duraihim",
+   "bytes": 273721,
+   "sha256": "ca44479b9d7bf4d33bfc8d6cc89f8fd8de0696981e14466e883ae03ea7cbbf18",
+   "ms": 17057
+  },
+  "AD-160081-162052": {
+   "file": "duraihim/AD-160081-162052.mp3",
+   "reciter": "duraihim",
+   "bytes": 316352,
+   "sha256": "3862f581867d1e2696114476c685809c3b62b46c597702f85e00f9083f881fcc",
+   "ms": 19722
+  },
+  "AD-162342-164036": {
+   "file": "duraihim/AD-162342-164036.mp3",
+   "reciter": "duraihim",
+   "bytes": 272466,
+   "sha256": "9f9309088a8a803dcc37802cd28ad3548e5c2aa88f3d0bf0b2784053388abf13",
+   "ms": 16979
+  },
+  "AD-164389-166651": {
+   "file": "duraihim/AD-164389-166651.mp3",
+   "reciter": "duraihim",
+   "bytes": 363164,
+   "sha256": "1497d53cde2245fb7769b50b65ed10ac76286504e9478b3a05adb65e7043d62e",
+   "ms": 22648
+  },
+  "AD-166894-167428": {
+   "file": "duraihim/AD-166894-167428.mp3",
+   "reciter": "duraihim",
+   "bytes": 86474,
+   "sha256": "5bf1330efdaf1a7c2d973708d07a4e0b5d925c42b366eee786d4e87e74d54957",
+   "ms": 5355
+  },
+  "AD-169864-170415": {
+   "file": "duraihim/AD-169864-170415.mp3",
+   "reciter": "duraihim",
+   "bytes": 88983,
+   "sha256": "a899077408fda10f7437ba6e2171e7dd46a303f3f4efcead80d5d748cfaedb2e",
+   "ms": 5511
+  },
+  "AD-170669-177837": {
+   "file": "duraihim/AD-170669-177837.mp3",
+   "reciter": "duraihim",
+   "bytes": 1148091,
+   "sha256": "3d7cccb8b49b7f6f2c3d65552b1217ec50dc2f37bc22891e7b05df2184a5866d",
+   "ms": 71706
+  },
+  "AD-180511-183445": {
+   "file": "duraihim/AD-180511-183445.mp3",
+   "reciter": "duraihim",
+   "bytes": 470997,
+   "sha256": "ff182b06cda243cba9da1cf15b603078e703ebdecbb8038728f3a10ac6f71158",
+   "ms": 29387
+  },
+  "AD-190386-194079": {
+   "file": "duraihim/AD-190386-194079.mp3",
+   "reciter": "duraihim",
+   "bytes": 591787,
+   "sha256": "89c86f4fbdda428b119f3becb24047c1e161f9029763502917b7f3026e78adb2",
+   "ms": 36937
+  },
+  "AD-206191-212080": {
+   "file": "duraihim/AD-206191-212080.mp3",
+   "reciter": "duraihim",
+   "bytes": 943291,
+   "sha256": "e8c36a3c30db8d63ed9e53b606736f60ac1e6f16cdfd06cb8572ceda3b54a8f6",
+   "ms": 58906
+  },
+  "AD-304276-310017": {
+   "file": "duraihim/AD-304276-310017.mp3",
+   "reciter": "duraihim",
+   "bytes": 919885,
+   "sha256": "76f398e100aaf812ce7612438c75990bc03b1d4cefa89043e2baa2f00bd0f83a",
+   "ms": 57443
+  },
+  "AD-321144-323228": {
+   "file": "duraihim/AD-321144-323228.mp3",
+   "reciter": "duraihim",
+   "bytes": 334742,
+   "sha256": "8460cd4d720e9f075a7668361d2a7f2bc6f58d5bdd10d56233fec9a3cdcb7ee4",
+   "ms": 20871
+  },
+  "AD-323500-324044": {
+   "file": "duraihim/AD-323500-324044.mp3",
+   "reciter": "duraihim",
+   "bytes": 88564,
+   "sha256": "540769e7a971b85c4041acf0f98c627b01830df6678a51d78d9d87f736ef303e",
+   "ms": 5485
+  },
+  "AD-325094-326759": {
+   "file": "duraihim/AD-325094-326759.mp3",
+   "reciter": "duraihim",
+   "bytes": 267451,
+   "sha256": "4bad858b4af9272822a2c29102d73f9880174014b89643878f4a03b98fe0c77b",
+   "ms": 16666
+  },
+  "AD-341636-342943": {
+   "file": "duraihim/AD-341636-342943.mp3",
+   "reciter": "duraihim",
+   "bytes": 210191,
+   "sha256": "6169c03c677f3c3f74b0910d0d339369b3d72bc106dc2768d4b7f23dad1d9081",
+   "ms": 13087
+  },
+  "AD-343876-345320": {
+   "file": "duraihim/AD-343876-345320.mp3",
+   "reciter": "duraihim",
+   "bytes": 231925,
+   "sha256": "5dbbd4dc6819a990477d2ce5beef6dc15490adfd45bf0294e1b71bdc34dd528c",
+   "ms": 14445
+  },
+  "AD-355032-358807": {
+   "file": "duraihim/AD-355032-358807.mp3",
+   "reciter": "duraihim",
+   "bytes": 605162,
+   "sha256": "783168cc1fb08aee620633ff726f522a95ce20504072860f865b8bc8a31396d4",
+   "ms": 37773
+  },
+  "AD-394773-396423": {
+   "file": "duraihim/AD-394773-396423.mp3",
+   "reciter": "duraihim",
+   "bytes": 264943,
+   "sha256": "71b15f18155b57981defff3573a3e722c083ab798a8a5d4680814eeaa9f9d4f2",
+   "ms": 16509
+  },
+  "AD-372930-373676": {
+   "file": "duraihim/AD-372930-373676.mp3",
+   "reciter": "duraihim",
+   "bytes": 120329,
+   "sha256": "c38242d9e23d35a28f8633db29cfadf5f0af861c7729aa886cbb9992c37babe8",
+   "ms": 7471
+  },
+  "AD-373949-374505": {
+   "file": "duraihim/AD-373949-374505.mp3",
+   "reciter": "duraihim",
+   "bytes": 90236,
+   "sha256": "3843466ecedf02336f57a11b1c35c294d11d9c7dc9ac37a360ad5b2506b663c9",
+   "ms": 5590
+  },
+  "AD-377971-378429": {
+   "file": "duraihim/AD-377971-378429.mp3",
+   "reciter": "duraihim",
+   "bytes": 74354,
+   "sha256": "c53fa7fa3bd1dc884d6ae5a3624173083a0dd4938c906218b846e129aa8d5b55",
+   "ms": 4597
+  },
+  "AD-387740-389038": {
+   "file": "duraihim/AD-387740-389038.mp3",
+   "reciter": "duraihim",
+   "bytes": 208937,
+   "sha256": "eeaf096da6986fd678bfd18a612a8d7ae85780195e6615704ab1c6323ebc54b2",
+   "ms": 13008
+  },
+  "AD-389728-390052": {
+   "file": "duraihim/AD-389728-390052.mp3",
+   "reciter": "duraihim",
+   "bytes": 53038,
+   "sha256": "1a549fa207c1ec400533e307dad3a8280ffa793fe719d51a2c9df92c9126ee8a",
+   "ms": 3265
+  },
+  "AD-398802-399821": {
+   "file": "duraihim/AD-398802-399821.mp3",
+   "reciter": "duraihim",
+   "bytes": 164215,
+   "sha256": "859a13f81f6ab13495014a10198cb51f1434fe1ed63e1a2ab959266580c56b0f",
+   "ms": 10213
+  },
+  "AD-411534-412015": {
+   "file": "duraihim/AD-411534-412015.mp3",
+   "reciter": "duraihim",
+   "bytes": 78116,
+   "sha256": "abced624460cd605fa4051fd3be81f4d0537f175cd57e2d285430e6da672d106",
+   "ms": 4832
+  },
+  "AD-412204-412799": {
+   "file": "duraihim/AD-412204-412799.mp3",
+   "reciter": "duraihim",
+   "bytes": 96506,
+   "sha256": "30ae4768c2416303e42751d2732b949402b9b6a297183bf1667f9fe80161e2ee",
+   "ms": 5982
+  },
+  "AD-413714-416275": {
+   "file": "duraihim/AD-413714-416275.mp3",
+   "reciter": "duraihim",
+   "bytes": 411229,
+   "sha256": "afdd8b7e2a05a04f4f27b3dfe273e98ae2078e899135e9ae06ea134d683e0357",
+   "ms": 25652
+  },
+  "AD-417001-417950": {
+   "file": "duraihim/AD-417001-417950.mp3",
+   "reciter": "duraihim",
+   "bytes": 152930,
+   "sha256": "f3e76d11163f142df5b5fbe2f7bbfa0be0827db329f43989b448c0b83a822a54",
+   "ms": 9508
+  },
+  "AD-420064-422928": {
+   "file": "duraihim/AD-420064-422928.mp3",
+   "reciter": "duraihim",
+   "bytes": 459712,
+   "sha256": "7cca53b0001b9f036f4d04548884e930dea3e5c2d9ecdd3e6ea2b2fd4ff4889e",
+   "ms": 28682
+  },
+  "AD-425085-426379": {
+   "file": "duraihim/AD-425085-426379.mp3",
+   "reciter": "duraihim",
+   "bytes": 208518,
+   "sha256": "0375117f8acab84061e8d4530c9181deeb26c2ab60b2c878cd6b59f40d9a171c",
+   "ms": 12982
+  },
+  "AD-427137-429628": {
+   "file": "duraihim/AD-427137-429628.mp3",
+   "reciter": "duraihim",
+   "bytes": 399526,
+   "sha256": "e1688546e251fd84828bfb18b242914c4673864110bf8658a9a6f08bfae655d6",
+   "ms": 24920
+  },
+  "AD-430349-434625": {
+   "file": "duraihim/AD-430349-434625.mp3",
+   "reciter": "duraihim",
+   "bytes": 685411,
+   "sha256": "fb9e63c20b98aca6777988366f8a057ed100da192ed80b7d77b1ac067d58723a",
+   "ms": 42788
+  },
+  "AD-449130-449581": {
+   "file": "duraihim/AD-449130-449581.mp3",
+   "reciter": "duraihim",
+   "bytes": 73518,
+   "sha256": "46f90dd1a0ed19356b8090d11541cab60292648ad305ac7711dfd8f39bc92e11",
+   "ms": 4545
+  },
+  "AD-453307-453869": {
+   "file": "duraihim/AD-453307-453869.mp3",
+   "reciter": "duraihim",
+   "bytes": 91072,
+   "sha256": "9468230b6e46448a6d78f1bd6a5e82f8f32072eacbdd2bba7e54cba342d90974",
+   "ms": 5642
+  },
+  "AD-455659-457682": {
+   "file": "duraihim/AD-455659-457682.mp3",
+   "reciter": "duraihim",
+   "bytes": 325129,
+   "sha256": "f113396400dd304352b28d99e185236397260b190f08a524f5b25fe8389af6f8",
+   "ms": 20271
+  },
+  "AD-458530-459189": {
+   "file": "duraihim/AD-458530-459189.mp3",
+   "reciter": "duraihim",
+   "bytes": 106537,
+   "sha256": "de9f5627a815810c0441d07ab1dc8805ee46e00b9bef5948c47f4a6624cba13a",
+   "ms": 6608
+  },
+  "AD-459409-461001": {
+   "file": "duraihim/AD-459409-461001.mp3",
+   "reciter": "duraihim",
+   "bytes": 255748,
+   "sha256": "3a7e4357769b5269bed5e220ed25e5a73cac25cc0d9d912a9cd3efa5be34bafe",
+   "ms": 15934
+  },
+  "AD-463249-464694": {
+   "file": "duraihim/AD-463249-464694.mp3",
+   "reciter": "duraihim",
+   "bytes": 232343,
+   "sha256": "d68dec92fd7c9b2bbf9a509a5eaf750712238b889a91ac58a067e5f34330f81e",
+   "ms": 14471
+  },
+  "AD-471520-473486": {
+   "file": "duraihim/AD-471520-473486.mp3",
+   "reciter": "duraihim",
+   "bytes": 315934,
+   "sha256": "702b665e01064f8f443e6cefa980663e25f6dff544fc116a9783611caa8466b4",
+   "ms": 19696
+  },
+  "AD-475194-475961": {
+   "file": "duraihim/AD-475194-475961.mp3",
+   "reciter": "duraihim",
+   "bytes": 123673,
+   "sha256": "c46a9cd7f8f5adffd3031605be230aef34031280a23e974ac2c466ca8181471c",
+   "ms": 7680
+  },
+  "AD-476438-477687": {
+   "file": "duraihim/AD-476438-477687.mp3",
+   "reciter": "duraihim",
+   "bytes": 200996,
+   "sha256": "af63b365c6cd0b90e02f176a44f714039133eac97a3d2dd88d2fe4131b98f723",
+   "ms": 12512
+  },
+  "AD-480460-481484": {
+   "file": "duraihim/AD-480460-481484.mp3",
+   "reciter": "duraihim",
+   "bytes": 165051,
+   "sha256": "7095d638cc3eb8b404655201cf2547cc83dd5cbb62a471d3f3a42add0242f5b9",
+   "ms": 10266
+  },
+  "AD-483791-484534": {
+   "file": "duraihim/AD-483791-484534.mp3",
+   "reciter": "duraihim",
+   "bytes": 119912,
+   "sha256": "44e8fc9c28acd9eb07d015a5bc1c17a5732d790b1525f814bd02abea5c383ff3",
+   "ms": 7444
+  },
+  "AD-490630-491088": {
+   "file": "duraihim/AD-490630-491088.mp3",
+   "reciter": "duraihim",
+   "bytes": 74354,
+   "sha256": "59b2b362b8dda8aa43a1cac448442e84ab12ac8041eb9f71a860e2ed358a64df",
+   "ms": 4597
+  },
+  "AD-491889-493400": {
+   "file": "duraihim/AD-491889-493400.mp3",
+   "reciter": "duraihim",
+   "bytes": 242791,
+   "sha256": "0c1dbe976f3f22c5f7a3744275d3978df5a09aabd60fe8586b989f847d8bfe9f",
+   "ms": 15124
+  },
+  "AD-493840-495811": {
+   "file": "duraihim/AD-493840-495811.mp3",
+   "reciter": "duraihim",
+   "bytes": 316352,
+   "sha256": "ff96ae2380fcb5667a48118a5506f5c80fa0f822eb15066799f9d4316eb7243a",
+   "ms": 19722
+  },
+  "AD-495409-495811": {
+   "file": "duraihim/AD-495409-495811.mp3",
+   "reciter": "duraihim",
+   "bytes": 65576,
+   "sha256": "3640c19c455c4602adf63bc5d2664a914047946fe3c6868ffc9869c421c5c71f",
+   "ms": 4048
+  },
+  "AD-497665-498541": {
+   "file": "duraihim/AD-497665-498541.mp3",
+   "reciter": "duraihim",
+   "bytes": 141227,
+   "sha256": "8bff874641048034bf922ca0b1070e59c29f3c58d1569a897ac7504027449735",
+   "ms": 8777
+  },
+  "AD-502343-503162": {
+   "file": "duraihim/AD-502343-503162.mp3",
+   "reciter": "duraihim",
+   "bytes": 132033,
+   "sha256": "d0ecda352f5f73ca54ee4e590dce54a27a787eff21a0695cf88b3d187777e4f0",
+   "ms": 8202
+  },
+  "AD-303686-304057": {
+   "file": "duraihim/AD-303686-304057.mp3",
+   "reciter": "duraihim",
+   "bytes": 60562,
+   "sha256": "555afcad8476f0d22f4c0981bb85b908061492bcad099b2f812c15b5482147d9",
+   "ms": 3735
+  },
+  "AD-504876-505865": {
+   "file": "duraihim/AD-504876-505865.mp3",
+   "reciter": "duraihim",
+   "bytes": 159617,
+   "sha256": "69bd7a6c117a70b9751a4320e7bf8c8fde00493503d72986a7a5b48f8554d665",
+   "ms": 9926
+  },
+  "AD-060199-061528": {
+   "file": "duraihim/AD-060199-061528.mp3",
+   "reciter": "duraihim",
+   "bytes": 213952,
+   "sha256": "60aa059c3b37389d23ab8ece7db38fbbe8ea344a593abc012176dea098d71bee",
+   "ms": 13322
+  },
+  "AD-511293-511596": {
+   "file": "duraihim/AD-511293-511596.mp3",
+   "reciter": "duraihim",
+   "bytes": 49694,
+   "sha256": "743e7783579f8f15b9974c121c130e85d7a8f3a3eab7c6667e4b5719e15b28db",
+   "ms": 3056
+  },
+  "AD-514116-514497": {
+   "file": "duraihim/AD-514116-514497.mp3",
+   "reciter": "duraihim",
+   "bytes": 61816,
+   "sha256": "5e68cba0c2f569b68fd1212fef6094b36c15934d210d094f36d56405b7e0b59a",
+   "ms": 3813
+  },
+  "AD-515110-515542": {
+   "file": "duraihim/AD-515110-515542.mp3",
+   "reciter": "duraihim",
+   "bytes": 70174,
+   "sha256": "61ae781010f276b3ce87495691a8811c6bea8ade6faeacbd67f40b6e4ce072f7",
+   "ms": 4336
+  },
+  "AD-516177-517088": {
+   "file": "duraihim/AD-516177-517088.mp3",
+   "reciter": "duraihim",
+   "bytes": 146661,
+   "sha256": "c44d6f135710bc06b8df1dd5693b9662df4e782d99e12916f2c3a96b64efed15",
+   "ms": 9116
+  },
+  "AD-517773-518671": {
+   "file": "duraihim/AD-517773-518671.mp3",
+   "reciter": "duraihim",
+   "bytes": 144989,
+   "sha256": "869becae75aa3664949ec015a0b5cbdc674fc4b891946ac9fefc4ffbcb472730",
+   "ms": 9012
+  },
+  "AD-519299-519572": {
+   "file": "duraihim/AD-519299-519572.mp3",
+   "reciter": "duraihim",
+   "bytes": 44679,
+   "sha256": "09bb2315b4c897822475aff0312baf4f3896229781d1c2ec25f369f912a1da84",
+   "ms": 2742
+  },
+  "AD-520226-521193": {
+   "file": "duraihim/AD-520226-521193.mp3",
+   "reciter": "duraihim",
+   "bytes": 155856,
+   "sha256": "52d38803a9a4c227742506a01ed18618787ecc027300d2eee7795c1b083b6de5",
+   "ms": 9691
+  },
+  "AD-537747-539654": {
+   "file": "duraihim/AD-537747-539654.mp3",
+   "reciter": "duraihim",
+   "bytes": 306321,
+   "sha256": "21c145d5d58a4df53f7807ea2c5820efb3f4f424838b29c195f2ac50ad45028b",
+   "ms": 19095
+  },
+  "AD-053664-053971": {
+   "file": "duraihim/AD-053664-053971.mp3",
+   "reciter": "duraihim",
+   "bytes": 50112,
+   "sha256": "910f5bc5fdc6d88d3e4fce2a4dd05dcd12a61dccb4f1172823ddb171b24c57be",
+   "ms": 3082
+  },
+  "AD-542419-543037": {
+   "file": "duraihim/AD-542419-543037.mp3",
+   "reciter": "duraihim",
+   "bytes": 100268,
+   "sha256": "804119d3b87005a43de4a15bb07b4f7382e69bcb4b933a51c521eec87f6a4ac4",
+   "ms": 6217
+  },
+  "AD-543224-544215": {
+   "file": "duraihim/AD-543224-544215.mp3",
+   "reciter": "duraihim",
+   "bytes": 160035,
+   "sha256": "b444d5e6df5ad1797e442cbff724148bf20761bd42a8387235cb72a6077b3a70",
+   "ms": 9952
+  },
+  "AD-546463-547941": {
+   "file": "duraihim/AD-546463-547941.mp3",
+   "reciter": "duraihim",
+   "bytes": 237776,
+   "sha256": "ec621ab5784294e9728f5d5969989bdd45f4649f55838f7a4c497d94f4846858",
+   "ms": 14811
+  },
+  "AD-556972-557640": {
+   "file": "duraihim/AD-556972-557640.mp3",
+   "reciter": "duraihim",
+   "bytes": 108208,
+   "sha256": "d0ab67c71c0e2813d5634f989324e756cf7cd9a6b03607ecd2ff0cf6d575f72c",
+   "ms": 6713
+  },
+  "AD-557988-559083": {
+   "file": "duraihim/AD-557988-559083.mp3",
+   "reciter": "duraihim",
+   "bytes": 176336,
+   "sha256": "7b17690ba21c78ceace7a1e8f2baf280e28904e287886892036d83db38482198",
+   "ms": 10971
+  },
+  "AD-559434-559990": {
+   "file": "duraihim/AD-559434-559990.mp3",
+   "reciter": "duraihim",
+   "bytes": 90237,
+   "sha256": "ffdd6b8ba27a54379183ce3cd23c9e253e676e0b1b2c488ea52b6372edb262cb",
+   "ms": 5590
+  },
+  "AD-561594-562748": {
+   "file": "duraihim/AD-561594-562748.mp3",
+   "reciter": "duraihim",
+   "bytes": 185531,
+   "sha256": "3210298b792d36d9b29765c49ebbc0da20d00a531c9d971b167c05cb42724e2e",
+   "ms": 11546
+  },
+  "AD-563643-565529": {
+   "file": "duraihim/AD-563643-565529.mp3",
+   "reciter": "duraihim",
+   "bytes": 302977,
+   "sha256": "b6713778af2840acf6f159f98c030a33305d506f140f3089a9096b49c191e999",
+   "ms": 18886
+  },
+  "AD-576797-577801": {
+   "file": "duraihim/AD-576797-577801.mp3",
+   "reciter": "duraihim",
+   "bytes": 161707,
+   "sha256": "1636f2921da1d9ecf2cc90d2b62ff1a1f79b7f3cf0b47d5292dc240a19144153",
+   "ms": 10057
+  },
+  "AD-578719-581025": {
+   "file": "duraihim/AD-578719-581025.mp3",
+   "reciter": "duraihim",
+   "bytes": 370269,
+   "sha256": "a329d1502e4a542d389f36647e37a2758c48fbe5a8f9f8b01a1a85b95a2e719b",
+   "ms": 23092
+  },
+  "AD-587807-588805": {
+   "file": "duraihim/AD-587807-588805.mp3",
+   "reciter": "duraihim",
+   "bytes": 160871,
+   "sha256": "0940f9ba52127cc7ba8e7a8b32c992f8a06c6d0779840975cfa67f69b7bd2b36",
+   "ms": 10004
+  },
+  "AD-596125-598115": {
+   "file": "duraihim/AD-596125-598115.mp3",
+   "reciter": "duraihim",
+   "bytes": 319278,
+   "sha256": "012d9c0e6ebb77a54c641ddeca3809e2ba3c68f2cc213365992a23b507e01d18",
+   "ms": 19905
+  },
+  "AD-607603-609218": {
+   "file": "duraihim/AD-607603-609218.mp3",
+   "reciter": "duraihim",
+   "bytes": 259509,
+   "sha256": "a6c4b5d6c830b67c5dae6b536942f12af11037a5fbc95d38e5c5d6ec1df86b9d",
+   "ms": 16169
+  },
+  "AD-612730-613560": {
+   "file": "duraihim/AD-612730-613560.mp3",
+   "reciter": "duraihim",
+   "bytes": 134122,
+   "sha256": "3006f8295a0cd13dfecdd0a4a1f159cb86fac5f2b11d354f9bbb625fc28efb91",
+   "ms": 8333
+  },
+  "AD-614339-618057": {
+   "file": "duraihim/AD-614339-618057.mp3",
+   "reciter": "duraihim",
+   "bytes": 595966,
+   "sha256": "951b6e39ee85debcd51d4766270dc0dda96990323b402b5e05879c635b29d1c3",
+   "ms": 37198
+  },
+  "AD-621446-622853": {
+   "file": "duraihim/AD-621446-622853.mp3",
+   "reciter": "duraihim",
+   "bytes": 226073,
+   "sha256": "41324d72a16f7bf3ed77071a27c73c842006fc6ac05eb34d917d36665a1390aa",
+   "ms": 14080
+  },
+  "AD-623182-624512": {
+   "file": "duraihim/AD-623182-624512.mp3",
+   "reciter": "duraihim",
+   "bytes": 213953,
+   "sha256": "64a9be384aaddb89e230a9479055725bd78f5499268fa9d95ab8c23b0bbecd1f",
+   "ms": 13322
+  },
+  "AD-629525-631335": {
+   "file": "duraihim/AD-629525-631335.mp3",
+   "reciter": "duraihim",
+   "bytes": 290439,
+   "sha256": "0300a0dab68af2286b876cbe9fca9add4e4944d1721f47c95f369b71ddb9ac19",
+   "ms": 18102
+  },
+  "AD-631656-633286": {
+   "file": "duraihim/AD-631656-633286.mp3",
+   "reciter": "duraihim",
+   "bytes": 262017,
+   "sha256": "9eed2fb2c341144b55adc0d5550ecc566bd0f354aff2f2df51a895f1dea2b341",
+   "ms": 16326
+  },
+  "AD-633611-635045": {
+   "file": "duraihim/AD-633611-635045.mp3",
+   "reciter": "duraihim",
+   "bytes": 230671,
+   "sha256": "0d9fda1e9553fd6f466d6d0835513896f0370c9beddcb69eea3bea4b2181c549",
+   "ms": 14367
+  },
+  "AD-638128-638970": {
+   "file": "duraihim/AD-638128-638970.mp3",
+   "reciter": "duraihim",
+   "bytes": 135794,
+   "sha256": "578913c1a310257fd56ce9578924b08334ec0b48d4de58d742bc3478d96f73bb",
+   "ms": 8437
+  },
+  "AD-641408-643135": {
+   "file": "duraihim/AD-641408-643135.mp3",
+   "reciter": "duraihim",
+   "bytes": 277482,
+   "sha256": "6d0a965a5ac324b83c70a7e791f14be675785dd0a49ddaf221d399ac6674d2e5",
+   "ms": 17293
+  },
+  "AD-654061-654705": {
+   "file": "duraihim/AD-654061-654705.mp3",
+   "reciter": "duraihim",
+   "bytes": 104447,
+   "sha256": "60828e7cf629f6fbf1fa4419cc424ecc0b1546fccc9f0d47100c062e0544d89e",
+   "ms": 6478
+  },
+  "AD-237698-240091": {
+   "file": "duraihim/AD-237698-240091.mp3",
+   "reciter": "duraihim",
+   "bytes": 384061,
+   "sha256": "a4548c02e95b425252b96c4cc211edceb27acd40024fe3843b06b2bb62980cb7",
+   "ms": 23954
+  },
+  "AD-202444-205746": {
+   "file": "duraihim/AD-202444-205746.mp3",
+   "reciter": "duraihim",
+   "bytes": 529512,
+   "sha256": "307e023ee500d6121b899e9756e1961c5858fd1ac9d2bdfc7ba6fb819847eaad",
+   "ms": 33044
+  },
+  "AD-077445-078749": {
+   "file": "duraihim/AD-077445-078749.mp3",
+   "reciter": "duraihim",
+   "bytes": 210191,
+   "sha256": "2b88d859deba82f297e83ac5e6028889833d4038ee0ddc22173a9ecee6285327",
+   "ms": 13087
+  },
+  "SS-410255-411883": {
+   "file": "shuwaihi/SS-410255-411883.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 261605,
+   "sha256": "3c12270457a72f1f88d35e0c9040c188fd444a3b3ab824427082060e92b802da",
+   "ms": 16300
+  },
+  "SS-160487-162810": {
+   "file": "shuwaihi/SS-160487-162810.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 372782,
+   "sha256": "9f4d7e295b9f4d450a460bc9d8e8cf88f8b964bc3fe5eda61e748e7ea0b2240e",
+   "ms": 23248
+  },
+  "SS-162779-164991": {
+   "file": "shuwaihi/SS-162779-164991.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 355228,
+   "sha256": "aa2d34d8300ca267fcf00bf7a818ca44715cd63a1ecadc9a44909c47a52ae8b3",
+   "ms": 22151
+  },
+  "SS-473113-474199": {
+   "file": "shuwaihi/SS-473113-474199.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 175087,
+   "sha256": "3b12e5206367657892b11aeda5256824dbf8fcd84fb15d4dfef09e4f037f6eaa",
+   "ms": 10893
+  },
+  "SS-456850-459061": {
+   "file": "shuwaihi/SS-456850-459061.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 355228,
+   "sha256": "0e11413934aad1e4b47e2463ec5136fabbe02e85754d4805b6fc516eb5f5c824",
+   "ms": 22151
+  },
+  "SS-459370-460765": {
+   "file": "shuwaihi/SS-459370-460765.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 224406,
+   "sha256": "332f95ad06fba5a9356fc29c09751d38ff79f40ed3775816ad94855bed35fd66",
+   "ms": 13975
+  },
+  "SS-471792-472899": {
+   "file": "shuwaihi/SS-471792-472899.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 178430,
+   "sha256": "49d4daa6e8e6726bcf5127fa8e2361652d79a1017c5c13290e0c2afea8e16967",
+   "ms": 11102
+  },
+  "SS-452793-453845": {
+   "file": "shuwaihi/SS-452793-453845.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 169653,
+   "sha256": "cb06959f3be1ffff5fb0793689b901d2c9a270914488306eed1cd57db22c6fb5",
+   "ms": 10553
+  },
+  "SS-478080-480432": {
+   "file": "shuwaihi/SS-478080-480432.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 377379,
+   "sha256": "0115d400d31c6b84bc9dd7141d56310d0b84978bd691372bbb3cc870dac80f84",
+   "ms": 23536
+  },
+  "SS-484094-485122": {
+   "file": "shuwaihi/SS-484094-485122.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 165473,
+   "sha256": "7deac5056ea111423fcb4faeb3efea7d96992a3be2015b6e1e9a7596d1bf4c30",
+   "ms": 10292
+  },
+  "SS-474431-475743": {
+   "file": "shuwaihi/SS-474431-475743.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 211031,
+   "sha256": "9559e61b7015a2eb8d79f181f1168b05350b90d9dea3bed425832cb741518760",
+   "ms": 13139
+  },
+  "SS-475730-478080": {
+   "file": "shuwaihi/SS-475730-478080.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 376962,
+   "sha256": "b9dae5015d2cb683a0a50f478aa372f17ca4493040a9f30e809762b161f06f03",
+   "ms": 23510
+  },
+  "SS-537716-538418": {
+   "file": "shuwaihi/SS-537716-538418.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 113647,
+   "sha256": "767874ffd94a8735490de45faecda658e5c048330a5356da956a5b9f6977b5f7",
+   "ms": 7053
+  },
+  "SS-422912-423864": {
+   "file": "shuwaihi/SS-422912-423864.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 153353,
+   "sha256": "4b306d14870e9e2599e1263b50e7c3702c6fa51ca2c7f3d808f64a5835080f49",
+   "ms": 9534
+  },
+  "SS-083475-084622": {
+   "file": "shuwaihi/SS-083475-084622.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 184700,
+   "sha256": "d90daa08169d640d03d1511d51cfa4e926adca6a271b9453e19f62af6c8b57e7",
+   "ms": 11493
+  },
+  "SS-136111-137017": {
+   "file": "shuwaihi/SS-136111-137017.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 146248,
+   "sha256": "2c5a00c9e8337f748907f69684d549dc2d6228f15cf05d46138219effdbd1bee",
+   "ms": 9090
+  },
+  "SS-139212-140186": {
+   "file": "shuwaihi/SS-139212-140186.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 156697,
+   "sha256": "0ff4bdea0862846861166db8071d3a30d1467d2e2036a2396e019220ec1e890d",
+   "ms": 9743
+  },
+  "SS-344568-344922": {
+   "file": "shuwaihi/SS-344568-344922.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 58058,
+   "sha256": "8ab9a7d9fe23aefa304c509ad69b9494a56b874d44e067c5a51da461ae7b8f58",
+   "ms": 3578
+  },
+  "SS-345156-345948": {
+   "file": "shuwaihi/SS-345156-345948.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 127858,
+   "sha256": "ed31e9e0fc26df6021ac053b509ddf6d869658e7b55fa5c483ba2c4a524f5055",
+   "ms": 7941
+  },
+  "SS-354419-355026": {
+   "file": "shuwaihi/SS-354419-355026.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 98182,
+   "sha256": "149181a86f99b75fce75a2e06cdcfe3ee72d1f8882d658e352463354ec06ecd7",
+   "ms": 6086
+  },
+  "SS-346551-348092": {
+   "file": "shuwaihi/SS-346551-348092.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 247394,
+   "sha256": "5cbd4f13a3f3765c81f12ceceb4844cf600d690ec43a9234045661902345daf9",
+   "ms": 15412
+  },
+  "SS-348092-348814": {
+   "file": "shuwaihi/SS-348092-348814.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 116990,
+   "sha256": "185e5122ac164d9100c053f417a132b923793b11deb7ed4fda74e15c497a41f7",
+   "ms": 7262
+  },
+  "SS-349090-349436": {
+   "file": "shuwaihi/SS-349090-349436.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 56387,
+   "sha256": "b6f688b8e9835a13664663b27b68ccca15c584e24e23aa7e67bde3a446871a65",
+   "ms": 3474
+  },
+  "SS-349404-350180": {
+   "file": "shuwaihi/SS-349404-350180.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 125350,
+   "sha256": "800c1a34b88779f6c6c96ea54abf011563f072d37770a4464bea4a460ecc7b22",
+   "ms": 7784
+  },
+  "SS-353151-353493": {
+   "file": "shuwaihi/SS-353151-353493.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 55968,
+   "sha256": "8e8597cd1f09cedeabfc5276dd20ef1111dae1a96dc1830c2318fa8644adcf6c",
+   "ms": 3448
+  },
+  "SS-358786-360677": {
+   "file": "shuwaihi/SS-358786-360677.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 303818,
+   "sha256": "f3689b871c845321cd832bbe1e371da28bed635c31d2593e92fbe22c3291d693",
+   "ms": 18938
+  },
+  "SS-369359-372500": {
+   "file": "shuwaihi/SS-369359-372500.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 503603,
+   "sha256": "aa4070e0ad22116695450060293c42abb1ae6c5d7c6d46ff8b1f06446b289504",
+   "ms": 31425
+  },
+  "SS-375525-377188": {
+   "file": "shuwaihi/SS-375525-377188.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 267456,
+   "sha256": "1a6e1e4ce94a92f770fc2a150383e95171e705a99bff53e0c10d2c9f46f3a51a",
+   "ms": 16666
+  },
+  "SS-377188-379342": {
+   "file": "shuwaihi/SS-377188-379342.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 345614,
+   "sha256": "f38e4c2ad78021932557f19dceb41f6d7124c664f9bd50cb07ca8e51b7fc2f66",
+   "ms": 21551
+  },
+  "SS-381273-383343": {
+   "file": "shuwaihi/SS-381273-383343.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 332240,
+   "sha256": "efc879c175e9b16ac38c354df4a8484c5295887ceb07fb53a19d99aac726bc67",
+   "ms": 20715
+  },
+  "SS-383362-384079": {
+   "file": "shuwaihi/SS-383362-384079.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 116154,
+   "sha256": "d3d3bdd2a4377d55c3e33877c8f65ba47399977422abdd76b63adf1b524812e0",
+   "ms": 7209
+  },
+  "SS-400881-402235": {
+   "file": "shuwaihi/SS-400881-402235.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 217719,
+   "sha256": "08e6dfb92cf7fae7457eeaf4716f1f34950255d5799e65692817780cee7b3a91",
+   "ms": 13557
+  },
+  "SS-420885-422241": {
+   "file": "shuwaihi/SS-420885-422241.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 218137,
+   "sha256": "826887f191d6803d6c11557aa477c59cb18ecddded41b12d93201a3a425fe747",
+   "ms": 13583
+  },
+  "SS-183940-185493": {
+   "file": "shuwaihi/SS-183940-185493.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 249902,
+   "sha256": "501edc390af22b74347e3dc0c2bfa8dde0c32033c46c6daf7f22a8e5decb24c4",
+   "ms": 15568
+  },
+  "SS-225147-226738": {
+   "file": "shuwaihi/SS-225147-226738.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 255753,
+   "sha256": "923674271d10fd67e674be651873af86ca683ecd67d0b3aac93c1167f34093bb",
+   "ms": 15934
+  },
+  "SS-226757-227546": {
+   "file": "shuwaihi/SS-226757-227546.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 127440,
+   "sha256": "e2515d76aff1a8e2a2accb80e3da6a6c9e9cb9d499b89c19c53dc685b6fc727d",
+   "ms": 7915
+  },
+  "SS-228465-229303": {
+   "file": "shuwaihi/SS-228465-229303.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 135381,
+   "sha256": "c0d699656673d8ad991cce707b3503e5ecd3ee0d62ea2cb2b76940b346895d1a",
+   "ms": 8411
+  },
+  "SS-229303-230220": {
+   "file": "shuwaihi/SS-229303-230220.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 147919,
+   "sha256": "f3beef091dfd2414fe2d7a6ded5062ab4979efe84b18632d9adfd0a6fe7a3423",
+   "ms": 9195
+  },
+  "SS-230220-230651": {
+   "file": "shuwaihi/SS-230220-230651.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 70180,
+   "sha256": "e538c953225df6bfe863185b59741cef43cd0a49b0c322abf667e57b12ca62d3",
+   "ms": 4336
+  },
+  "SS-238885-240062": {
+   "file": "shuwaihi/SS-238885-240062.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 189298,
+   "sha256": "951c8ace140ef0bd23af64828959875c07235d45d9db398b50943267eece3f67",
+   "ms": 11781
+  },
+  "SS-247466-248665": {
+   "file": "shuwaihi/SS-247466-248665.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 193059,
+   "sha256": "4ea458441799c06d1a55f79d5fc4bf778a84d6c5523dc44cde63a08ccea2b558",
+   "ms": 12016
+  },
+  "SS-252404-252773": {
+   "file": "shuwaihi/SS-252404-252773.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 60148,
+   "sha256": "0c72838594bb7aef4b7c5c65cc5842318ba59f144bd8c0a08e37ce381dc782d4",
+   "ms": 3709
+  },
+  "SS-264776-266781": {
+   "file": "shuwaihi/SS-264776-266781.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 322209,
+   "sha256": "8aaef9db153416516a0dacdb1af2b21a5738a74445c785c2d76e2db775baa0d8",
+   "ms": 20088
+  },
+  "SS-270743-272077": {
+   "file": "shuwaihi/SS-270743-272077.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 214793,
+   "sha256": "c0a0f091d7c0f3f68ddfb3592e761ac6ae8b0c1ffa263f85e8a0b8730193ae37",
+   "ms": 13374
+  },
+  "SS-285164-287036": {
+   "file": "shuwaihi/SS-285164-287036.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 300475,
+   "sha256": "818d3165426550603e39016787a669236293449218648ab0571dbe2345335115",
+   "ms": 18729
+  },
+  "SS-292589-293293": {
+   "file": "shuwaihi/SS-292589-293293.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 114065,
+   "sha256": "15ac4890266ebe482c6936f1f3468058a8f63ff95b3cbb7f2610136e7f3fbe05",
+   "ms": 7079
+  },
+  "SS-296170-296641": {
+   "file": "shuwaihi/SS-296170-296641.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 76449,
+   "sha256": "eac98d8bbc058c6778bbedf6cdea8a7c252770b2f89be2fd159b6a49f1494102",
+   "ms": 4728
+  },
+  "SS-297757-300125": {
+   "file": "shuwaihi/SS-297757-300125.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 379887,
+   "sha256": "471c35ebc852535bb67d28ec798aca2a9fa30796bcf858e2000332c8aa3ecb6b",
+   "ms": 23693
+  },
+  "SS-300292-300981": {
+   "file": "shuwaihi/SS-300292-300981.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 111558,
+   "sha256": "962c8d4a6826ac4363774ef61f86bb3996840752a4bc256de838ffc138d8dab7",
+   "ms": 6922
+  },
+  "SS-300981-302674": {
+   "file": "shuwaihi/SS-300981-302674.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 272053,
+   "sha256": "331578f71e763e07aa27ba3962dcd0062aeaecc921d2ace85e10f167035ae04c",
+   "ms": 16953
+  },
+  "SS-318211-319364": {
+   "file": "shuwaihi/SS-318211-319364.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 185536,
+   "sha256": "1fbc74d017e639747e7efb461e7311b4232fc23e0926f93a2cb167cb532b8cc9",
+   "ms": 11546
+  },
+  "SS-327126-327562": {
+   "file": "shuwaihi/SS-327126-327562.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 71015,
+   "sha256": "97e94d4a9863dbb488e60973a7e3d2abed21aa3aeb669183a322622f1faa1d38",
+   "ms": 4388
+  },
+  "SS-327938-329451": {
+   "file": "shuwaihi/SS-327938-329451.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 243214,
+   "sha256": "8219e443822bd9deca315aaf18f494f108f0effdd3f00fa1f5bf8df50a91dec1",
+   "ms": 15151
+  },
+  "SS-332257-332734": {
+   "file": "shuwaihi/SS-332257-332734.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 77285,
+   "sha256": "331f79676627322e72ac488f00ae37d28b2e59ae7f525330a06e83457f106d31",
+   "ms": 4780
+  },
+  "SS-333000-333806": {
+   "file": "shuwaihi/SS-333000-333806.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 130366,
+   "sha256": "6c9515ee75999286dbdebf8f999be7f50a08c785955b26c9e8dce16eb0325b74",
+   "ms": 8097
+  },
+  "SS-492933-495335": {
+   "file": "shuwaihi/SS-492933-495335.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 385739,
+   "sha256": "7b332434b5df30e433a5bbf7a48801c0bc82e5d53fc9458b5701746500850dee",
+   "ms": 24058
+  },
+  "SS-495625-496531": {
+   "file": "shuwaihi/SS-495625-496531.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 146248,
+   "sha256": "9d3a29cc41d83ccf65fa1a63fb11a1b70f08c9afe6464293b977a008b0cd0b64",
+   "ms": 9090
+  },
+  "SS-115196-116328": {
+   "file": "shuwaihi/SS-115196-116328.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 182192,
+   "sha256": "592799775cf2b073eb844cbe371cedb1457c46bce8eb2eb13bfda5d159f8d0f9",
+   "ms": 11337
+  },
+  "SS-506693-507096": {
+   "file": "shuwaihi/SS-506693-507096.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 65582,
+   "sha256": "8ed011dc70aad0e51560fd7e80d3a18042e769b469884d111f539a7e212b4468",
+   "ms": 4048
+  },
+  "SS-507488-508007": {
+   "file": "shuwaihi/SS-507488-508007.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 84390,
+   "sha256": "8d2e4e1c5cfc025fc9f8ccdffd0a84378ed9eea32df8760202ff6d7694f0d8ca",
+   "ms": 5224
+  },
+  "SS-508380-509418": {
+   "file": "shuwaihi/SS-508380-509418.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 167146,
+   "sha256": "08c83632a1bd73ac0af41cc1f65ade954cd0dd8c7c2ff9d07c5255f3dd60e64b",
+   "ms": 10396
+  },
+  "SS-511155-511577": {
+   "file": "shuwaihi/SS-511155-511577.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 68925,
+   "sha256": "57e6078f18ddbd872419924c7c0c24211d6d8ac87a47745c1d453f5c3fbb08f1",
+   "ms": 4257
+  },
+  "SS-511903-512881": {
+   "file": "shuwaihi/SS-511903-512881.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 157951,
+   "sha256": "e057cd931392d37f250c70074dc8becc8aec4c110b05ffd6a6086743e86d80e5",
+   "ms": 9822
+  },
+  "SS-528221-530174": {
+   "file": "shuwaihi/SS-528221-530174.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 313850,
+   "sha256": "70ec003646e5e408e65e9eda3652d24b7362b173a2019750b096687bd0551de0",
+   "ms": 19565
+  },
+  "SS-110980-111161": {
+   "file": "shuwaihi/SS-110980-111161.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 30056,
+   "sha256": "5b93d6ac6e05e15179dfe97ce3b66b51d7b3fd393a3f687e23d3057a8aa0450b",
+   "ms": 1828
+  },
+  "SS-554046-555511": {
+   "file": "shuwaihi/SS-554046-555511.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 235691,
+   "sha256": "27ebc7b4afdce44fb6b36dcdc90a9fc77481ae7f2c040a0f679c24c6bc63d525",
+   "ms": 14680
+  },
+  "SS-558065-558787": {
+   "file": "shuwaihi/SS-558065-558787.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 116572,
+   "sha256": "997d80e4450c1f002c628305e49bf744d2899873fa64aef6ba48381cb7fec36d",
+   "ms": 7235
+  },
+  "SS-559323-561377": {
+   "file": "shuwaihi/SS-559323-561377.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 330150,
+   "sha256": "0387de2d1df4fe7ff018dbbbea94544062d2e2f03f8f53e6653516fc64830484",
+   "ms": 20584
+  },
+  "SS-561835-563380": {
+   "file": "shuwaihi/SS-561835-563380.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 248230,
+   "sha256": "f1ffe5b9c1dcae12f6cfb268cd38c633851c55ef0a26071e71223375cc47072f",
+   "ms": 15464
+  },
+  "SS-570196-571452": {
+   "file": "shuwaihi/SS-570196-571452.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 201837,
+   "sha256": "929953c1f5eb8225f86167e8433e6d27cf1ea175946d47b6796f00dde122a8c3",
+   "ms": 12564
+  },
+  "SS-581342-583520": {
+   "file": "shuwaihi/SS-581342-583520.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 349794,
+   "sha256": "2e9bbb86c87771f611acb71e0b5eb12de88d69206af3d448e57161a8feed4152",
+   "ms": 21812
+  },
+  "SS-593404-595155": {
+   "file": "shuwaihi/SS-593404-595155.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 281248,
+   "sha256": "af960e0668af87dd02be4268a4395916429a9ebb3b7abf48a6b6635e2d55927f",
+   "ms": 17528
+  },
+  "SS-597823-598789": {
+   "file": "shuwaihi/SS-597823-598789.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 155442,
+   "sha256": "b9a1dd0f299c9f983e1b671880900b7bad2232a92d5aa0a4a4ec500987d1a8a1",
+   "ms": 9665
+  },
+  "SS-635894-636798": {
+   "file": "shuwaihi/SS-635894-636798.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 145830,
+   "sha256": "78856280295f39897d2726d9d4618fd2aa504ab192f57f924ea639a9cd5b4add",
+   "ms": 9064
+  },
+  "SS-636798-638449": {
+   "file": "shuwaihi/SS-636798-638449.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 265366,
+   "sha256": "aa44a8bec09d9201694fbcb14ee467d86fc11ba8d6bc8a0a4abf1fb2cce99d9d",
+   "ms": 16535
+  },
+  "SS-159343-160487": {
+   "file": "shuwaihi/SS-159343-160487.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 184282,
+   "sha256": "5a34a73d3188135d370f5341e4182b69d59329d3357eb6d5c26c1e16bb4f2dae",
+   "ms": 11467
+  },
+  "SS-446490-448139": {
+   "file": "shuwaihi/SS-446490-448139.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 265366,
+   "sha256": "4167afb94fe789024482956c6b34863c08407cedfcae0b26e12b843fe1c8029f",
+   "ms": 16535
+  },
+  "SS-128223-129226": {
+   "file": "shuwaihi/SS-128223-129226.mp3",
+   "reciter": "shuwaihi",
+   "bytes": 161712,
+   "sha256": "e66979a4653faef5cb74d240c6fc616630e61423492e06a142d4e319939f4b32",
+   "ms": 10057
   }
  },
  "adhkar": {
@@ -1438,7 +2826,9 @@
   },
   "3028ad863532422c88dade4e7d4816d199754f3b999e0a6d030d9eb5b2cf112e": {
    "clips": {
-    "jumah": "OD-087"
+    "jumah": "OD-087",
+    "duraihim": "AD-273006-274164",
+    "shuwaihi": "SS-473113-474199"
    },
    "category": "أذكار الصباح",
    "index": 6
@@ -1446,49 +2836,60 @@
   "6236f0302a762715860575ba2cd8d4c674006f1747c7970f1368fb82cc61a5c6": {
    "clips": {
     "jumah": "OD-080-1",
-    "abbad": "FA-11-28475-31651"
+    "abbad": "FA-11-28475-31651",
+    "duraihim": "AD-255507-257769",
+    "shuwaihi": "SS-456850-459061"
    },
    "category": "أذكار الصباح",
    "index": 7
   },
   "755410c13c941eba7f3e1b8ed524a219ffe72a4e1ba0561e7f915978440045d4": {
    "clips": {
-    "jumah": "OD-081-1"
+    "jumah": "OD-081-1",
+    "duraihim": "AD-258314-259381",
+    "shuwaihi": "SS-459370-460765"
    },
    "category": "أذكار الصباح",
    "index": 8
   },
   "3803e707b1cbbc2a8d569d42dda7999078395bcc4dd57d16572511dd75d134fc": {
    "clips": {
-    "jumah": "OD-083"
+    "jumah": "OD-083",
+    "duraihim": "AD-263136-263845"
    },
    "category": "أذكار الصباح",
    "index": 9
   },
   "10c131f25b991a883a19d029dd06c91c09d4cb36f0537a1c8d435142733a2b54": {
    "clips": {
-    "jumah": "OD-086"
+    "jumah": "OD-086",
+    "duraihim": "AD-271454-272387",
+    "shuwaihi": "SS-471792-472899"
    },
    "category": "أذكار الصباح",
    "index": 10
   },
   "032f0ee8b52609a95c14edfcbf6d69281185c1ec5c7e3136ffbc669aefefe0c0": {
    "clips": {
-    "jumah": "OD-078-1"
+    "jumah": "OD-078-1",
+    "duraihim": "AD-250141-251241",
+    "shuwaihi": "SS-452793-453845"
    },
    "category": "أذكار الصباح",
    "index": 11
   },
   "4a652dcaae2e90b3a0d12aac1c885e57832c047149cf068f4feb8ef66ff1696f": {
    "clips": {
-    "jumah": "OD-090-1"
+    "jumah": "OD-090-1",
+    "shuwaihi": "SS-478080-480432"
    },
    "category": "أذكار الصباح",
    "index": 12
   },
   "2949db32510cbfef0948436ba5d5846a593c8f81822cb4ab48de9efe439d16a7": {
    "clips": {
-    "jumah": "OD-094"
+    "jumah": "OD-094",
+    "shuwaihi": "SS-484094-485122"
    },
    "category": "أذكار الصباح",
    "index": 13
@@ -1502,14 +2903,17 @@
   },
   "163dae531cc00f8b1577cde14ee0d95e437324a5c3f6fd6f74af746489891638": {
    "clips": {
-    "jumah": "OD-088"
+    "jumah": "OD-088",
+    "duraihim": "AD-274551-276065",
+    "shuwaihi": "SS-474431-475743"
    },
    "category": "أذكار الصباح",
    "index": 17
   },
   "68a280bc6e189159791b12c3e0a30666213131eed76fe29dc63d67af4b0350d1": {
    "clips": {
-    "jumah": "OD-089-1"
+    "jumah": "OD-089-1",
+    "shuwaihi": "SS-475730-478080"
    },
    "category": "أذكار الصباح",
    "index": 18
@@ -1523,7 +2927,9 @@
   },
   "69cb8d30aad6b260e0d5c49882e634cfad3c5fb3e0b2406bdae3bc0918926d0c": {
    "clips": {
-    "jumah": "OD-097"
+    "jumah": "OD-097",
+    "duraihim": "AD-548734-549364",
+    "shuwaihi": "SS-537716-538418"
    },
    "category": "أذكار الصباح",
    "index": 20
@@ -1538,14 +2944,17 @@
   "accd21d03ba9468c485ca347377213a244bf49d194790da5316f6bcaa6f06b38": {
    "clips": {
     "jumah": "OD-073",
-    "abbad": "FA-09-00538-02288"
+    "abbad": "FA-09-00538-02288",
+    "duraihim": "AD-214384-215369",
+    "shuwaihi": "SS-422912-423864"
    },
    "category": "أذكار الصباح",
    "index": 26
   },
   "b31dffd687acb1f53e3164784ab0b237eabb50cce5cd6ee1610f5ad56a6a9628": {
    "clips": {
-    "jumah": "OD-091"
+    "jumah": "OD-091",
+    "duraihim": "AD-281184-281576"
    },
    "category": "أذكار الصباح",
    "index": 29
@@ -1581,7 +2990,8 @@
   "24d88cbf40c608df3479fe8fa871196cd6d68f91cd98a0f882026c8c33e5bef4": {
    "clips": {
     "jumah": "OD-078-2",
-    "abbad": "FA-11-27674-28475"
+    "abbad": "FA-11-27674-28475",
+    "duraihim": "AD-251613-252409"
    },
    "category": "أذكار المساء",
    "index": 43
@@ -1721,7 +3131,8 @@
   },
   "947da9b9a969f51c0ba94e6b525cf394b52a46aa12d1785b2936e5250fe42f11": {
    "clips": {
-    "jumah": "OD-028"
+    "jumah": "OD-028",
+    "duraihim": "AD-093538-094810"
    },
    "category": "دعاء الاستفتاح",
    "index": 88
@@ -1735,42 +3146,53 @@
   },
   "1d3c81d704e89b7f6818e2bf8854285c19e63b486a7b19c83e477db67b6c2c98": {
    "clips": {
-    "jumah": "OD-034"
+    "jumah": "OD-034",
+    "duraihim": "AD-132160-132789",
+    "shuwaihi": "SS-345156-345948"
    },
    "category": "دعاء الركوع",
    "index": 94
   },
   "194c4a8700593badbc22b450a557c0907ed067868f45ca3ff13f1f71c2dc6789": {
    "clips": {
-    "jumah": "OD-035"
+    "jumah": "OD-035",
+    "duraihim": "AD-121982-122595",
+    "shuwaihi": "SS-354419-355026"
    },
    "category": "دعاء الركوع",
    "index": 95
   },
   "4ecb9efc7386e13f8d436242a138bbe6c1175a848b3aa8a39b479b964e8d4b4a": {
    "clips": {
-    "jumah": "OD-036"
+    "jumah": "OD-036",
+    "shuwaihi": "SS-346551-348092"
    },
    "category": "دعاء الركوع",
    "index": 96
   },
   "0b76686a6951cdbd2ad017531fb9cb34f108e23cf227fc58ed93ce5f5390fdc1": {
    "clips": {
-    "jumah": "OD-037"
+    "jumah": "OD-037",
+    "duraihim": "AD-136008-136867",
+    "shuwaihi": "SS-348092-348814"
    },
    "category": "دعاء الركوع",
    "index": 97
   },
   "de5150d6ac3b2aeeaed94d8daf6b04a2c0d3ff2897096ddbdaf80d4c1db04e6c": {
    "clips": {
-    "jumah": "OD-038"
+    "jumah": "OD-038",
+    "duraihim": "AD-126023-126398",
+    "shuwaihi": "SS-349090-349436"
    },
    "category": "دعاء الرفع من الركوع",
    "index": 98
   },
   "ee21bf1590962585b731bf71aab02b0502b1e17e14eaae03965830dd05322c31": {
    "clips": {
-    "jumah": "OD-039"
+    "jumah": "OD-039",
+    "duraihim": "AD-126615-127440",
+    "shuwaihi": "SS-349404-350180"
    },
    "category": "دعاء الرفع من الركوع",
    "index": 99
@@ -1784,35 +3206,42 @@
   },
   "204a830ee7fecd054b079fe2cc7d97b1a498154eb3e64835b89c4f62197e4003": {
    "clips": {
-    "jumah": "OD-035"
+    "jumah": "OD-035",
+    "duraihim": "AD-121982-122595",
+    "shuwaihi": "SS-354419-355026"
    },
    "category": "دعاء السجود",
    "index": 103
   },
   "3c153c95f4b6193795dc288ebc9e08f162bf72c7c18ed0448ba55d432c1b2e5d": {
    "clips": {
-    "jumah": "OD-044"
+    "jumah": "OD-044",
+    "duraihim": "AD-133903-135892"
    },
    "category": "دعاء السجود",
    "index": 104
   },
   "5f5c5c91b82c1362256a99b399b79ae62f1c138d34403eda100da36868535c8e": {
    "clips": {
-    "jumah": "OD-046"
+    "jumah": "OD-046",
+    "duraihim": "AD-136998-138402"
    },
    "category": "دعاء السجود",
    "index": 106
   },
   "f01e8efd3a3021d56535d547a6bb0c9fd47bdbaef5c885f1722c83d3f2791a9f": {
    "clips": {
-    "jumah": "OD-047"
+    "jumah": "OD-047",
+    "duraihim": "AD-352945-354790",
+    "shuwaihi": "SS-358786-360677"
    },
    "category": "دعاء السجود",
    "index": 107
   },
   "f8bb7b0f636453d01ee03029bc48908bb96ed70152bdb644994549638984774e": {
    "clips": {
-    "jumah": "OD-048"
+    "jumah": "OD-048",
+    "duraihim": "AD-141347-141851"
    },
    "category": "دعاء الجلسة بين السجدتين",
    "index": 108
@@ -1826,7 +3255,8 @@
   },
   "053f60cf9b9feda1b86630d23f7ef8765fbdcb1a467d4a5cb7b5842a2adc219e": {
    "clips": {
-    "jumah": "OD-051"
+    "jumah": "OD-051",
+    "duraihim": "AD-145604-147218"
    },
    "category": "دعاء سجود التلاوة",
    "index": 111
@@ -1840,49 +3270,61 @@
   },
   "f855e61288a209b3d49519ab52bd5737ec8074d5a3a0fb12dab7b196a038b106": {
    "clips": {
-    "jumah": "OD-053"
+    "jumah": "OD-053",
+    "duraihim": "AD-151712-154595",
+    "shuwaihi": "SS-369359-372500"
    },
    "category": "الصلاة على النبي بعد التشهد",
    "index": 113
   },
   "4838a952ef87c297f796ae3f5b0136572d3d7340de17f24b0f452b27f8b32407": {
    "clips": {
-    "jumah": "OD-054"
+    "jumah": "OD-054",
+    "duraihim": "AD-154723-157193"
    },
    "category": "الصلاة على النبي بعد التشهد",
    "index": 114
   },
   "6707e8958af7ca09ff5a36ffa2293f7cec79bb4acee5dafb05e31a3f8f78c172": {
    "clips": {
-    "jumah": "OD-055"
+    "jumah": "OD-055",
+    "duraihim": "AD-158088-159792",
+    "shuwaihi": "SS-375525-377188"
    },
    "category": "الدعاء بعد التشهد الأخير قبل السلام",
    "index": 115
   },
   "2ae7943fbb3c0f409003dfd3d92318cd3bb3e7a3ce744ed350d5d187f2748b41": {
    "clips": {
-    "jumah": "OD-056"
+    "jumah": "OD-056",
+    "duraihim": "AD-160081-162052",
+    "shuwaihi": "SS-377188-379342"
    },
    "category": "الدعاء بعد التشهد الأخير قبل السلام",
    "index": 116
   },
   "2e21b254214102e01ae0a7c577fbe5f6abfb75309b785e1b1edd70643d6ab262": {
    "clips": {
-    "jumah": "OD-057"
+    "jumah": "OD-057",
+    "duraihim": "AD-162342-164036"
    },
    "category": "الدعاء بعد التشهد الأخير قبل السلام",
    "index": 117
   },
   "f42b61f8351a9976381569e0da88758ea1dc674d5b10bed670abcf989f7adcd5": {
    "clips": {
-    "jumah": "OD-058"
+    "jumah": "OD-058",
+    "duraihim": "AD-164389-166651",
+    "shuwaihi": "SS-381273-383343"
    },
    "category": "الدعاء بعد التشهد الأخير قبل السلام",
    "index": 118
   },
   "5d57bad5cecfb5f3bcf011c881a44f4fa83af10debfd436b878c0bc3cf160ac7": {
    "clips": {
-    "jumah": "OD-059"
+    "jumah": "OD-059",
+    "duraihim": "AD-166894-167428",
+    "shuwaihi": "SS-383362-384079"
    },
    "category": "الدعاء بعد التشهد الأخير قبل السلام",
    "index": 119
@@ -1896,14 +3338,16 @@
   },
   "bbbea69c2455b2e21531911c63b7312d8486dd7ea318ae53a3b9f58a8b577791": {
    "clips": {
-    "jumah": "OD-061"
+    "jumah": "OD-061",
+    "duraihim": "AD-169864-170415"
    },
    "category": "الدعاء بعد التشهد الأخير قبل السلام",
    "index": 121
   },
   "d9f969e3c13e73afc60257459563df5c8f0899fb52cd4a12f9fbf86db870cf8d": {
    "clips": {
-    "jumah": "OD-062"
+    "jumah": "OD-062",
+    "duraihim": "AD-170669-177837"
    },
    "category": "الدعاء بعد التشهد الأخير قبل السلام",
    "index": 122
@@ -1917,7 +3361,8 @@
   },
   "8a0ddcddc5ada471c4523af093d5846a48f4d9dd1f762fe2a0f9b5fbccde8533": {
    "clips": {
-    "jumah": "OD-064"
+    "jumah": "OD-064",
+    "duraihim": "AD-180511-183445"
    },
    "category": "الدعاء بعد التشهد الأخير قبل السلام",
    "index": 124
@@ -1931,7 +3376,8 @@
   },
   "bb3994d1314ae239d0e9e9f43f96df7c7ede2595c1e4852fd29be2d6d52b18a9": {
    "clips": {
-    "jumah": "OD-068"
+    "jumah": "OD-068",
+    "duraihim": "AD-190386-194079"
    },
    "category": "الأذكار بعد السلام من الصلاة",
    "index": 128
@@ -1952,7 +3398,8 @@
   },
   "a75b922857426689968eec65ac73f4337682035f2a618dd06cbfa0b56c044481": {
    "clips": {
-    "jumah": "OD-071"
+    "jumah": "OD-071",
+    "duraihim": "AD-206191-212080"
    },
    "category": "الأذكار بعد السلام من الصلاة",
    "index": 131
@@ -1960,14 +3407,17 @@
   "7218a1d2275e7f4c2aee94b34da7f6bc93f931b5c8b694384f24fa58c46a642a": {
    "clips": {
     "jumah": "OD-073",
-    "abbad": "FA-09-00538-02288"
+    "abbad": "FA-09-00538-02288",
+    "duraihim": "AD-214384-215369",
+    "shuwaihi": "SS-422912-423864"
    },
    "category": "الأذكار بعد السلام من الصلاة",
    "index": 133
   },
   "9471e96b56349d2633c8312670c52e3f72eba1f52c148e601e9434a9f6df0172": {
    "clips": {
-    "jumah": "OD-071"
+    "jumah": "OD-071",
+    "duraihim": "AD-304276-310017"
    },
    "category": "أذكار النوم",
    "index": 136
@@ -1989,14 +3439,16 @@
   },
   "c0becffb7b3709e3462dd934880044c5dff61f3f21c0f2a6302e02bf1afff26f": {
    "clips": {
-    "jumah": "OD-103"
+    "jumah": "OD-103",
+    "duraihim": "AD-321144-323228"
    },
    "category": "أذكار النوم",
    "index": 139
   },
   "dffa5a100683781d2c422d043ac9b191f060eab8e92b42e91961f35cd48a0116": {
    "clips": {
-    "jumah": "OD-104"
+    "jumah": "OD-104",
+    "duraihim": "AD-323500-324044"
    },
    "category": "أذكار النوم",
    "index": 140
@@ -2024,7 +3476,8 @@
   },
   "67691cceccd9e5d76ec7e9c07e1b646f38a35046382be05db26894884e6f2e3a": {
    "clips": {
-    "jumah": "OD-112"
+    "jumah": "OD-112",
+    "duraihim": "AD-341636-342943"
    },
    "category": "الدعاء إذا تقلب في الليل",
    "index": 148
@@ -2032,7 +3485,8 @@
   "0eff15c36409b2d4f16edf0ff5688fa89b9e9e821e79d8c0ba42dd822d071af0": {
    "clips": {
     "jumah": "OD-113",
-    "abbad": "FA-14-00393-02207"
+    "abbad": "FA-14-00393-02207",
+    "duraihim": "AD-343876-345320"
    },
    "category": "دعاء الفزع في النوم و من بلي بالوحشة",
    "index": 149
@@ -2046,14 +3500,17 @@
   },
   "ad21c083945135fd355fe85d9b71405db2f363c073d9ef46843f9d7db16ac9f8": {
    "clips": {
-    "jumah": "OD-047"
+    "jumah": "OD-047",
+    "duraihim": "AD-352945-354790",
+    "shuwaihi": "SS-358786-360677"
    },
    "category": "دعاء قنوت الوتر",
    "index": 153
   },
   "9d0d985ed16fec4bcfcc3ba764dda77000d7a0c472e1839a59f21aabe5ee74ae": {
    "clips": {
-    "jumah": "OD-118"
+    "jumah": "OD-118",
+    "duraihim": "AD-355032-358807"
    },
    "category": "دعاء قنوت الوتر",
    "index": 154
@@ -2068,49 +3525,58 @@
   "a02d08dc62d208dc1035f06bee910a3cc0daefcc27b5c8a1a1d23864bf9ba160": {
    "clips": {
     "jumah": "OD-121",
-    "abbad": "FA-22-01587-03448"
+    "abbad": "FA-22-01587-03448",
+    "duraihim": "AD-394773-396423"
    },
    "category": "دعاء الهم والحزن",
    "index": 157
   },
   "58989d504da6455f1a8cd8bc987cc520db5a710cc6047ec2db8ee10e0977af24": {
    "clips": {
-    "jumah": "OD-125"
+    "jumah": "OD-125",
+    "duraihim": "AD-373949-374505"
    },
    "category": "دعاء الكرب",
    "index": 161
   },
   "8ef2a25e7d2a85c2a707c7978d772fb71ae7d5f232734b2c6f6bd74bbf21627c": {
    "clips": {
-    "jumah": "OD-126"
+    "jumah": "OD-126",
+    "shuwaihi": "SS-228465-229303"
    },
    "category": "دعاء لقاء العدو و ذي السلطان",
    "index": 162
   },
   "5f3d6be332c45242e3061c66ee06376965894700b3df1161e852afea0327302e": {
    "clips": {
-    "jumah": "OD-127"
+    "jumah": "OD-127",
+    "shuwaihi": "SS-229303-230220"
    },
    "category": "دعاء لقاء العدو و ذي السلطان",
    "index": 163
   },
   "3d66f1a8230c1241f55277c47edeb26f8a3dd0a6aa25e6c128c40a3a227ca7be": {
    "clips": {
-    "jumah": "OD-128"
+    "jumah": "OD-128",
+    "duraihim": "AD-377971-378429",
+    "shuwaihi": "SS-230220-230651"
    },
    "category": "دعاء لقاء العدو و ذي السلطان",
    "index": 164
   },
   "ce14f37136d722e027e4cd56ad7dfa0ddb7dc458bdc5a65ab0cd6c4a7c95dfb4": {
    "clips": {
-    "jumah": "OD-131"
+    "jumah": "OD-131",
+    "duraihim": "AD-387740-389038",
+    "shuwaihi": "SS-238885-240062"
    },
    "category": "الدعاء على العدو",
    "index": 167
   },
   "f37d1685ab4fde37fce8fba1bf0c60e1165c92843f3a822eccc0029bfe25970b": {
    "clips": {
-    "jumah": "OD-132"
+    "jumah": "OD-132",
+    "duraihim": "AD-389728-390052"
    },
    "category": "ما يقول من خاف قوما",
    "index": 168
@@ -2118,42 +3584,50 @@
   "3ced3f5595213422235dc8ed696670df35c105cb9ba956fb35286f502e6a8d3f": {
    "clips": {
     "jumah": "OD-139",
-    "abbad": "FA-24-00256-01588"
+    "abbad": "FA-24-00256-01588",
+    "duraihim": "AD-398802-399821",
+    "shuwaihi": "SS-247466-248665"
    },
    "category": "دعاء من استصعب عليه أمر",
    "index": 175
   },
   "7d70ece01b412d9814c9ade36379e2139729df64fbb84088c461379e395e02d7": {
    "clips": {
-    "jumah": "OD-144"
+    "jumah": "OD-144",
+    "shuwaihi": "SS-252404-252773"
    },
    "category": "الدعاء حينما يقع ما لا يرضاه أو غلب على أمره",
    "index": 180
   },
   "9a2b15fb5c8bc0ed8ff287e843a5c2dc4fa415c222f3f9034dc27d1830ad7948": {
    "clips": {
-    "jumah": "OD-147"
+    "jumah": "OD-147",
+    "duraihim": "AD-411534-412015"
    },
    "category": "الدعاء للمريض في عيادته",
    "index": 183
   },
   "fb5660c67f9748eb4f52b4635c10b0e40a8eccd1bdc21d55d409b52872fc1137": {
    "clips": {
-    "jumah": "OD-148"
+    "jumah": "OD-148",
+    "duraihim": "AD-412204-412799"
    },
    "category": "الدعاء للمريض في عيادته",
    "index": 184
   },
   "68b3889fe35b76253e6d8ec349916dc56282978a5909d33830b2c06d0c6c3751": {
    "clips": {
-    "jumah": "OD-150"
+    "jumah": "OD-150",
+    "duraihim": "AD-417001-417950"
    },
    "category": "دعاء المريض الذي يئس من حياته",
    "index": 186
   },
   "1ab57e777bbb4ae364ab49692f39fef0ff1e1078c49b37bb951950fb7f7222a8": {
    "clips": {
-    "jumah": "OD-154"
+    "jumah": "OD-154",
+    "duraihim": "AD-425085-426379",
+    "shuwaihi": "SS-270743-272077"
    },
    "category": "دعاء من أصيب بمصيبة",
    "index": 190
@@ -2174,14 +3648,18 @@
   },
   "2d086e081174eebf3c4b87d36b29e58620ca28cad32a7cd469e3e131dba0a65f": {
    "clips": {
-    "jumah": "OD-161"
+    "jumah": "OD-161",
+    "duraihim": "AD-449130-449581",
+    "shuwaihi": "SS-292589-293293"
    },
    "category": "الدعاء للفرط في الصلاة عليه",
    "index": 197
   },
   "e03c465388ae6763752566b6a7c793be4333af7c74a55dfff98402db7e2a50c1": {
    "clips": {
-    "jumah": "OD-163"
+    "jumah": "OD-163",
+    "duraihim": "AD-453307-453869",
+    "shuwaihi": "SS-296170-296641"
    },
    "category": "الدعاء عند إدخال الميت القبر",
    "index": 199
@@ -2195,14 +3673,18 @@
   },
   "ea0448807f45587c33c999ca0d9e9097e14b7cc73b1987cd14730c4a162343b7": {
    "clips": {
-    "jumah": "OD-166"
+    "jumah": "OD-166",
+    "duraihim": "AD-458530-459189",
+    "shuwaihi": "SS-300292-300981"
    },
    "category": "دعاء الريح",
    "index": 202
   },
   "2fda5d8e7d36ba5e45ef4f73d9deced7f0b95aee655935b2a5cc60741ae72fda": {
    "clips": {
-    "jumah": "OD-167"
+    "jumah": "OD-167",
+    "duraihim": "AD-459409-461001",
+    "shuwaihi": "SS-300981-302674"
    },
    "category": "دعاء الريح",
    "index": 203
@@ -2217,7 +3699,8 @@
   "57505f9a0ebd48866669537a6325664a73f787c2957cb08e79639c63893dff61": {
    "clips": {
     "jumah": "OD-169",
-    "abbad": "FA-31-00169-01464"
+    "abbad": "FA-31-00169-01464",
+    "duraihim": "AD-463249-464694"
    },
    "category": "من أدعية الاستسقاء",
    "index": 205
@@ -2260,7 +3743,8 @@
   "2932a70b6c767226e6ce8e62ce896d8a49f95d45415743de756e1857726a19b3": {
    "clips": {
     "jumah": "OD-175",
-    "abbad": "FA-34-00188-02374"
+    "abbad": "FA-34-00188-02374",
+    "duraihim": "AD-471520-473486"
    },
    "category": "دعاء رؤية الهلال",
    "index": 211
@@ -2274,14 +3758,17 @@
   },
   "79508646e648041c2834c5bc5652414d02dad6bd698e97408681c9f59ccbc7f3": {
    "clips": {
-    "jumah": "OD-177"
+    "jumah": "OD-177",
+    "duraihim": "AD-475194-475961"
    },
    "category": "الدعاء عند إفطار الصائم - الصوم",
    "index": 213
   },
   "9b1b89b378cace0cbf9213f95c1804f89e280650e0167cfd8aa41279dd807b76": {
    "clips": {
-    "jumah": "OD-180"
+    "jumah": "OD-180",
+    "duraihim": "AD-480460-481484",
+    "shuwaihi": "SS-318211-319364"
    },
    "category": "الدعاء عند الفراغ من الطعام",
    "index": 216
@@ -2295,7 +3782,8 @@
   },
   "8a6cae247f05e03eb205e60164ea63b91c229184136c82a0b47a28a6b9d398ce": {
    "clips": {
-    "jumah": "OD-182"
+    "jumah": "OD-182",
+    "duraihim": "AD-483791-484534"
    },
    "category": "دعاء الضيف لصاحب الطعام",
    "index": 218
@@ -2316,28 +3804,36 @@
   },
   "b9348f804baf425cea4f957db7a2ff0e8262daa2aa45b0557d9a30293c82ebe6": {
    "clips": {
-    "jumah": "OD-187"
+    "jumah": "OD-187",
+    "duraihim": "AD-491889-493400",
+    "shuwaihi": "SS-327938-329451"
    },
    "category": "الدعاء عند رؤية باكورة الثمر",
    "index": 223
   },
   "0cd710c39f4a2ab26a44451265181040ff9ca6610ab86b6733260b3699facd41": {
    "clips": {
-    "jumah": "OD-188-3"
+    "jumah": "OD-188-3",
+    "duraihim": "AD-495409-495811",
+    "shuwaihi": "SS-332257-332734"
    },
    "category": "ما يقال للكافر إذا عطس فحمد الله",
    "index": 225
   },
   "abcaf540259ee960cad7271584330ce0215aa6b9200538e8b810c1da5b1aae43": {
    "clips": {
-    "jumah": "OD-190"
+    "jumah": "OD-190",
+    "duraihim": "AD-497665-498541",
+    "shuwaihi": "SS-333000-333806"
    },
    "category": "الدعاء للمتزوج",
    "index": 226
   },
   "faedeaf0fbaa3a887cccd029e46060d4295e33d64573c775ae7812eb1ce29fcc": {
    "clips": {
-    "jumah": "OD-192"
+    "jumah": "OD-192",
+    "duraihim": "AD-502343-503162",
+    "shuwaihi": "SS-495625-496531"
    },
    "category": "الدعاء قبل إتيان الزوجة - الجماع",
    "index": 228
@@ -2345,14 +3841,16 @@
   "193f40b0dcf2e4a43b888d291eb59c5cf191332e37f815009f93e5c31b951d22": {
    "clips": {
     "jumah": "OD-138",
-    "abbad": "FA-11-01016-01346"
+    "abbad": "FA-11-01016-01346",
+    "duraihim": "AD-303686-304057"
    },
    "category": "دعاء الغضب",
    "index": 229
   },
   "83267abae2c6034d84ea70b61e3ffc7d6a6d65f5957caaeb432117c549a272f5": {
    "clips": {
-    "jumah": "OD-194"
+    "jumah": "OD-194",
+    "duraihim": "AD-504876-505865"
    },
    "category": "دعاء من رأى مبتلى",
    "index": 230
@@ -2360,7 +3858,9 @@
   "3c0472984f1b8b123d9f128ee025f341d416615bf5b59da9f5abfc43ff46aec6": {
    "clips": {
     "jumah": "OD-015",
-    "abbad": "FA-47-00280-01904"
+    "abbad": "FA-47-00280-01904",
+    "duraihim": "AD-060199-061528",
+    "shuwaihi": "SS-115196-116328"
    },
    "category": "كفارة اﻟﻤﺠلس",
    "index": 232
@@ -2374,49 +3874,61 @@
   },
   "928eb54beb88fcff964bd0eee7c85a02f9cb4250a95f039a911c89e6709b38d4": {
    "clips": {
-    "jumah": "OD-198"
+    "jumah": "OD-198",
+    "duraihim": "AD-511293-511596"
    },
    "category": "الدعاء لمن صنع إليك معروفا",
    "index": 234
   },
   "5ed0bff2f0cd6c70f36fd7646fcecf00d0cad1a3d59b1c9de8b1101c17524fa5": {
    "clips": {
-    "jumah": "OD-200"
+    "jumah": "OD-200",
+    "duraihim": "AD-514116-514497",
+    "shuwaihi": "SS-506693-507096"
    },
    "category": "الدعاء لمن قال إني أحبك في الله",
    "index": 236
   },
   "9730dc34f65e4c6b38045d7d1772cd33299e65c2b0c4c57cf722907861c16dfc": {
    "clips": {
-    "jumah": "OD-201"
+    "jumah": "OD-201",
+    "duraihim": "AD-515110-515542",
+    "shuwaihi": "SS-507488-508007"
    },
    "category": "الدعاء لمن عرض عليك ماله",
    "index": 237
   },
   "c4d2be664cc2f5b1c12904aa80664b94fb03cc020d5ec0f2256fdf6a05bfada0": {
    "clips": {
-    "jumah": "OD-202"
+    "jumah": "OD-202",
+    "duraihim": "AD-516177-517088",
+    "shuwaihi": "SS-508380-509418"
    },
    "category": "الدعاء لمن أقرض عند القضاء",
    "index": 238
   },
   "6bc1f61034d7c1eb615175d3cc6bf51d84418b0ff0c3652de030978221977ff4": {
    "clips": {
-    "jumah": "OD-203"
+    "jumah": "OD-203",
+    "duraihim": "AD-517773-518671"
    },
    "category": "دعاء الخوف من الشرك",
    "index": 239
   },
   "9a0b4b2a2bf2ea32c149bfd3a11b739c129664cfa72e2066318562e840a0474f": {
    "clips": {
-    "jumah": "OD-204"
+    "jumah": "OD-204",
+    "duraihim": "AD-519299-519572",
+    "shuwaihi": "SS-511155-511577"
    },
    "category": "الدعاء لمن قال بارك الله فيك",
    "index": 240
   },
   "c8d2646867f2580fd54c8ef73663a80d5d8d4341746bbbc4c1d620d864e32512": {
    "clips": {
-    "jumah": "OD-205"
+    "jumah": "OD-205",
+    "duraihim": "AD-520226-521193",
+    "shuwaihi": "SS-511903-512881"
    },
    "category": "دعاء كراهية الطيرة",
    "index": 241
@@ -2439,14 +3951,18 @@
   "5b31d2258e9ba7a8db55c495245054e51fc89104fbb741eb2f979fee9ed3f996": {
    "clips": {
     "jumah": "OD-209",
-    "abbad": "FA-41-00173-03015"
+    "abbad": "FA-41-00173-03015",
+    "duraihim": "AD-537747-539654",
+    "shuwaihi": "SS-528221-530174"
    },
    "category": "دعاء دخول السوق",
    "index": 245
   },
   "af8aeb4b4d4e79e54f8fe3482347541e9e8091936a0db14719797555721ecea6": {
    "clips": {
-    "jumah": "OD-009"
+    "jumah": "OD-009",
+    "duraihim": "AD-053664-053971",
+    "shuwaihi": "SS-110980-111161"
    },
    "category": "الدعاء إذا تعس المركوب",
    "index": 246
@@ -2461,7 +3977,8 @@
   },
   "ff5621a223cb79a19c06b42180716f74e7192bfcbabca996836a7e6a7908e8d6": {
    "clips": {
-    "jumah": "OD-212"
+    "jumah": "OD-212",
+    "duraihim": "AD-542419-543037"
    },
    "category": "دعاء المقيم للمسافر",
    "index": 248
@@ -2469,21 +3986,25 @@
   "fbcef75b09c7aeb1fcca01f50b556b5cf3e96d82f287096e27809536c5e973df": {
    "clips": {
     "jumah": "OD-213",
-    "abbad": "FA-43-01026-01936"
+    "abbad": "FA-43-01026-01936",
+    "duraihim": "AD-543224-544215"
    },
    "category": "دعاء المقيم للمسافر",
    "index": 249
   },
   "43362b77dd3ad898636c0f77efabbbd9bbb97844ad173f6a0af4aa10f8013b04": {
    "clips": {
-    "jumah": "OD-215"
+    "jumah": "OD-215",
+    "duraihim": "AD-546463-547941"
    },
    "category": "دعاء المسافر إذا أسحر",
    "index": 251
   },
   "3436e9474288718b41e8a45e56ac07e506ff363ad028f33d64e8592fd2fb789d": {
    "clips": {
-    "jumah": "OD-097"
+    "jumah": "OD-097",
+    "duraihim": "AD-548734-549364",
+    "shuwaihi": "SS-537716-538418"
    },
    "category": "الدعاء إذا نزل مترلا في سفر أو غيره",
    "index": 252
@@ -2498,14 +4019,16 @@
   },
   "c2d1a7cbf4012d55bb5d28a5af5c1eec2db4b6a9ab697e1b69c9e21778d256be": {
    "clips": {
-    "jumah": "OD-233"
+    "jumah": "OD-233",
+    "shuwaihi": "SS-570196-571452"
    },
    "category": "كيف يلبي المحرم في الحج أو العمرة ؟",
    "index": 269
   },
   "45264f7ff6daa4e4c2fee819224112f2abd923f2df54faa8b1e8c679d4d51be2": {
    "clips": {
-    "jumah": "OD-235"
+    "jumah": "OD-235",
+    "duraihim": "AD-587807-588805"
    },
    "category": "الدعاء بين الركن اليماني والحجر الأسود",
    "index": 271
@@ -2520,7 +4043,9 @@
   "0ad0fce0a1a2de7955ea85892b22b4fd661274670a89d2db887a92954e0f5066": {
    "clips": {
     "jumah": "OD-246",
-    "abbad": "FA-45-00247-01178"
+    "abbad": "FA-45-00247-01178",
+    "duraihim": "AD-612730-613560",
+    "shuwaihi": "SS-597823-598789"
    },
    "category": "ما يقول عند الذبح أو النحر",
    "index": 282
@@ -2528,21 +4053,25 @@
   "bf7be576e3a0de511b0f6b69268a44202a2727ad3d6a56594f96dc1afe233cef": {
    "clips": {
     "jumah": "OD-071",
-    "abbad": "FA-12-00387-05635"
+    "abbad": "FA-12-00387-05635",
+    "duraihim": "AD-304276-310017"
    },
    "category": "الرُّقية الشرعية من القرآن الكريم",
    "index": 306
   },
   "b16a7b8140c9209e7992e6ffed0c74735cc778a25aa798b3f32c4a27fdfc3ef8": {
    "clips": {
-    "jumah": "OD-097"
+    "jumah": "OD-097",
+    "duraihim": "AD-548734-549364",
+    "shuwaihi": "SS-537716-538418"
    },
    "category": "الرُّقية الشرعية من السنة النبوية",
    "index": 315
   },
   "958108e137290178b411a4806bd0027ba4769a72ca305b432bf3912b802e516c": {
    "clips": {
-    "jumah": "OD-148"
+    "jumah": "OD-148",
+    "duraihim": "AD-412204-412799"
    },
    "category": "الرُّقية الشرعية من السنة النبوية",
    "index": 318
@@ -2564,7 +4093,9 @@
   "468ae2c0569667ac8c76aab6dff3168e1d1e8b948c7516fff164cfd2557bc836": {
    "clips": {
     "jumah": "OD-070-a",
-    "abbad": "FA-11-07646-09213"
+    "abbad": "FA-11-07646-09213",
+    "duraihim": "AD-293384-295423",
+    "shuwaihi": "SS-410255-411883"
    },
    "category": "أذكار المساء",
    "index": 33
@@ -2572,14 +4103,18 @@
   "9d0824bbe2c0a2d08206546568f65de9e158a24971699e48bb276cd0cd9d8774": {
    "clips": {
     "jumah": "OD-070-b",
-    "abbad": "FA-11-09203-11659"
+    "abbad": "FA-11-09203-11659",
+    "duraihim": "AD-237117-240091",
+    "shuwaihi": "SS-160487-162810"
    },
    "category": "أذكار المساء",
    "index": 34
   },
   "8bc0c2a83b40318a5f16bffa274fe022bc4fee46ea55000420874ff07a70cac9": {
    "clips": {
-    "jumah": "OD-070-c"
+    "jumah": "OD-070-c",
+    "duraihim": "AD-201914-205746",
+    "shuwaihi": "SS-162779-164991"
    },
    "category": "أذكار المساء",
    "index": 35
@@ -2587,7 +4122,8 @@
   "96c1f02f326030aa6a6b3f0021426364107132529bc852b1b32da6b2d95e0448": {
    "clips": {
     "jumah": "OD-082-a",
-    "abbad": "FA-11-42832-44719"
+    "abbad": "FA-11-42832-44719",
+    "duraihim": "AD-259729-261203"
    },
    "category": "أذكار المساء",
    "index": 46
@@ -2608,7 +4144,8 @@
   },
   "8819160e8985fcb91b92a4b79fcc29c55a0caa61959214e3bb7e431d3d5ba7d2": {
    "clips": {
-    "abbad": "FA-17-10742-12335"
+    "abbad": "FA-17-10742-12335",
+    "shuwaihi": "SS-225147-226738"
    },
    "category": "دعاء الكرب",
    "index": 159
@@ -2622,21 +4159,26 @@
   },
   "52beeb33abc17ae995fbf2d00fed0f27ea2290b49bc88e69bd6dbd12ad48b3c6": {
    "clips": {
-    "abbad": "FA-28-01035-04389"
+    "abbad": "FA-28-01035-04389",
+    "duraihim": "AD-455659-457682",
+    "shuwaihi": "SS-297757-300125"
    },
    "category": "دعاء زيارة القبور",
    "index": 201
   },
   "6048b17a645a59594782e90a8eea94b323478d1bf13dddb8134708c5e6add14b": {
    "clips": {
-    "abbad": "FA-11-09441-11659"
+    "abbad": "FA-11-09441-11659",
+    "duraihim": "AD-237698-240091"
    },
    "category": "الرُّقية الشرعية من القرآن الكريم",
    "index": 310
   },
   "6411546af220c53c299628bd0691ba15352ba58c4da1c0ef2a238faa0e77773b": {
    "clips": {
-    "abbad": "FA-07-00350-01451"
+    "abbad": "FA-07-00350-01451",
+    "duraihim": "AD-077445-078749",
+    "shuwaihi": "SS-128223-129226"
    },
    "category": "الرُّقية الشرعية من السنة النبوية",
    "index": 312
@@ -2664,7 +4206,8 @@
   },
   "215847189a411458aa3c6af78ade1edf78eb846c63c1c748c803f61628ee327c": {
    "clips": {
-    "duraihim": "AD-212280-213601"
+    "duraihim": "AD-212280-213601",
+    "shuwaihi": "SS-420885-422241"
    },
    "category": "الأذكار بعد السلام من الصلاة",
    "index": 132
@@ -2692,7 +4235,8 @@
   },
   "7c107a5fcb318332864d580c449d7057811865a4a552279eeef3795b06e26a76": {
    "clips": {
-    "duraihim": "AD-441004-443075"
+    "duraihim": "AD-441004-443075",
+    "shuwaihi": "SS-285164-287036"
    },
    "category": "الدعاء للميت في الصلاة عليه",
    "index": 195
@@ -2713,14 +4257,16 @@
   },
   "be81b357adf49ff9fc1263f959410bcb006631d2d578b25b70c05958c3e74161": {
    "clips": {
-    "duraihim": "AD-565498-567109"
+    "duraihim": "AD-565498-567109",
+    "shuwaihi": "SS-554046-555511"
    },
    "category": "إفشاء السلام",
    "index": 261
   },
   "195c5ef922d04a03c3f362ae807d21e9c520f5aebd36c62d444634ee1d4cd16f": {
    "clips": {
-    "duraihim": "AD-569543-570228"
+    "duraihim": "AD-569543-570228",
+    "shuwaihi": "SS-558065-558787"
    },
    "category": "كيف يرد السلام على الكافر إذا سلم",
    "index": 263
@@ -2755,17 +4301,321 @@
   },
   "de41ded46cfbd93dfafbbe196e7a2ed5b169ca4a27e85f6c63df7f8d71f5d663": {
    "clips": {
-    "duraihim": "AD-649976-651152"
+    "duraihim": "AD-649976-651152",
+    "shuwaihi": "SS-635894-636798"
    },
    "category": "التسبيح، التحميد، التهليل، التكبير",
    "index": 300
   },
   "a66068e6e2318ecf4ed83f88be98d2d1ac8cdc6eab0d3e55a20aea93dec4af62": {
    "clips": {
-    "duraihim": "AD-651133-652891"
+    "duraihim": "AD-651133-652891",
+    "shuwaihi": "SS-636798-638449"
    },
    "category": "التسبيح، التحميد، التهليل، التكبير",
    "index": 301
+  },
+  "7bef62d31a83740379a5f967efb9276472d708e3b9a7a894cc4d56cd0f493417": {
+   "clips": {
+    "jumah": "OD-175-277"
+   },
+   "category": "دعاء التعجب والأمر السار",
+   "index": 277
+  },
+  "942f67bb82561fa453419b03e07153c7629230c59bcdee92066adef23e34e25e": {
+   "clips": {
+    "duraihim": "AD-010180-011433",
+    "shuwaihi": "SS-083475-084622"
+   },
+   "category": "أذكار الصباح",
+   "index": 28
+  },
+  "70986accda9669d565910510bf8a334ae21809d01fddd5b5efa8f5def57b9246": {
+   "clips": {
+    "duraihim": "AD-084257-086665"
+   },
+   "category": "أذكار الآذان",
+   "index": 83
+  },
+  "28bd696012c0727c48e4314fa7aa948792c59af13dcdf36dc4c9d39aedff5941": {
+   "clips": {
+    "duraihim": "AD-131410-131730",
+    "shuwaihi": "SS-353151-353493"
+   },
+   "category": "دعاء السجود",
+   "index": 101
+  },
+  "7325c1fb5228fcd384a170fb02b67baf0a2c06c103e04bae4a518d4993723919": {
+   "clips": {
+    "duraihim": "AD-325094-326759",
+    "shuwaihi": "SS-183940-185493"
+   },
+   "category": "أذكار النوم",
+   "index": 142
+  },
+  "11925cbe9ed8130d007f150f8ac73180640b57edf0e373fa9c1c05926616bf30": {
+   "clips": {
+    "duraihim": "AD-372930-373676",
+    "shuwaihi": "SS-226757-227546"
+   },
+   "category": "دعاء الكرب",
+   "index": 160
+  },
+  "1466e52e57dbad1aaaab164eded86b7b29938be332178edd3cf846759f5dac13": {
+   "clips": {
+    "duraihim": "AD-413714-416275"
+   },
+   "category": "فضل عيادة المريض",
+   "index": 185
+  },
+  "a9ebb1789154b90e7d2ce3430c083f46030153e72cc4f05ba67b0fc583c6e7da": {
+   "clips": {
+    "duraihim": "AD-420064-422928"
+   },
+   "category": "دعاء المريض الذي يئس من حياته",
+   "index": 188
+  },
+  "5e2e1acbf999189da5af5eb279d4a6c8a5ed88c5c3ef804c132bc7cc2481710e": {
+   "clips": {
+    "duraihim": "AD-427137-429628"
+   },
+   "category": "الدعاء عند إغماض الميت",
+   "index": 191
+  },
+  "f27b651746ab2c98ee1cc3839633dcb199ff025c6a92cc68ec7d1e86b700e259": {
+   "clips": {
+    "duraihim": "AD-430349-434625"
+   },
+   "category": "الدعاء للميت في الصلاة عليه",
+   "index": 192
+  },
+  "55385f8be276ea2a2548c9cab5f3d5686acf2a7efb652fa4f8fcfde1736f88b6": {
+   "clips": {
+    "duraihim": "AD-476438-477687"
+   },
+   "category": "الدعاء قبل الطعام",
+   "index": 214
+  },
+  "20e945e79828c7500fcf0ced9efb036a1d95d6436db6337df64f2e029b3470eb": {
+   "clips": {
+    "duraihim": "AD-490630-491088",
+    "shuwaihi": "SS-327126-327562"
+   },
+   "category": "ما يقول الصائم إذا سابه أحد",
+   "index": 222
+  },
+  "a61a85903259d78885eb834a965f9a261de2218c4209b856713cdc142892026d": {
+   "clips": {
+    "duraihim": "AD-493840-495811"
+   },
+   "category": "دعاء العطاس",
+   "index": 224
+  },
+  "017b4b84cb93d2674090a9d82f963fa443876f0e3dc7279ca029ca4831bf78e8": {
+   "clips": {
+    "duraihim": "AD-556972-557640"
+   },
+   "category": "فضل الصلاة على النبي صلى الله عليه و سلم",
+   "index": 255
+  },
+  "b664a04d37b0c6d691a00a5c81efaa07583c6f09ab29fe026df17060b249e73c": {
+   "clips": {
+    "duraihim": "AD-557988-559083"
+   },
+   "category": "فضل الصلاة على النبي صلى الله عليه و سلم",
+   "index": 256
+  },
+  "81b52da476bb78b3b773737cd659cc31df93cca5fdcb701bcb30037079e5a148": {
+   "clips": {
+    "duraihim": "AD-559434-559990"
+   },
+   "category": "فضل الصلاة على النبي صلى الله عليه و سلم",
+   "index": 257
+  },
+  "423b093acaf3b3beb8d0526c128c3fb708e06d9b03cab83138b109c691677c35": {
+   "clips": {
+    "duraihim": "AD-561594-562748"
+   },
+   "category": "فضل الصلاة على النبي صلى الله عليه و سلم",
+   "index": 259
+  },
+  "a087ebb7d790aa831ea1bb19fc45099ce7337184831db3de441f86b845c702bf": {
+   "clips": {
+    "duraihim": "AD-563643-565529"
+   },
+   "category": "إفشاء السلام",
+   "index": 260
+  },
+  "4641d645a91d65a1c8c644592946affc962a66a989195d71ffb8efeafb33821b": {
+   "clips": {
+    "duraihim": "AD-576797-577801"
+   },
+   "category": "الدعاء لمن سببته",
+   "index": 266
+  },
+  "b6eed6ef96f4242987187f67ad6a1bc12f81c918395a88c935cc90f02c425cb6": {
+   "clips": {
+    "duraihim": "AD-578719-581025"
+   },
+   "category": "ما يقول المسلم إذا مدح المسلم",
+   "index": 267
+  },
+  "e0571fcc201f31dddd7926c7b2cd2866a23010a82e6b121edcf0ecade77c005f": {
+   "clips": {
+    "duraihim": "AD-596125-598115",
+    "shuwaihi": "SS-581342-583520"
+   },
+   "category": "الدعاء يوم عرفة",
+   "index": 273
+  },
+  "e153c730ed6e088d98838c318aac62e8ca3f8989ebc1303478e999f7fe3a3683": {
+   "clips": {
+    "duraihim": "AD-607603-609218",
+    "shuwaihi": "SS-593404-595155"
+   },
+   "category": "ما يقول من أحس وجعا في جسده",
+   "index": 279
+  },
+  "12b3dd26cb250cc699e59a1beb57c8f19309ca827f8880e3e294f7161c436ae3": {
+   "clips": {
+    "duraihim": "AD-614339-618057"
+   },
+   "category": "ما يقول لرد كيد مردة الشياطين",
+   "index": 283
+  },
+  "2865f8eea3c70e606c28f3cec9a903084c9e06b3fbacc2eb929ccbcf209a4b58": {
+   "clips": {
+    "duraihim": "AD-621446-622853"
+   },
+   "category": "الاستغفار و التوبة",
+   "index": 286
+  },
+  "57dc31f7dcd1785758081bfe08534933b31350f1a07313f5adcc5a9c968d4b36": {
+   "clips": {
+    "duraihim": "AD-623182-624512"
+   },
+   "category": "الاستغفار و التوبة",
+   "index": 287
+  },
+  "c9ff68a9c11dd9882a561782dc5207cc853f311e3b9ff8aba438de5c476fb09e": {
+   "clips": {
+    "duraihim": "AD-629525-631335"
+   },
+   "category": "التسبيح، التحميد، التهليل، التكبير",
+   "index": 291
+  },
+  "ec9c5aec501c9cf65e1202d9077969525e9569e15a4b41ed1ed6b021f32bac8c": {
+   "clips": {
+    "duraihim": "AD-631656-633286"
+   },
+   "category": "التسبيح، التحميد، التهليل، التكبير",
+   "index": 292
+  },
+  "f43015d153e0f21783d9a90414eb8214dd9554c05a3a78bd5d74519226cb8d8a": {
+   "clips": {
+    "duraihim": "AD-633611-635045"
+   },
+   "category": "التسبيح، التحميد، التهليل، التكبير",
+   "index": 293
+  },
+  "85fa1fcc6fe1c386d6587add78a242fc9edca68747c5af9d25e3e027ba67345b": {
+   "clips": {
+    "duraihim": "AD-638128-638970"
+   },
+   "category": "التسبيح، التحميد، التهليل، التكبير",
+   "index": 295
+  },
+  "805a7eaaafe214239eef9556f0eb69e7e5ec74faf648518d4e4c0fdfc5f603c1": {
+   "clips": {
+    "duraihim": "AD-641408-643135"
+   },
+   "category": "التسبيح، التحميد، التهليل، التكبير",
+   "index": 297
+  },
+  "0a93532163587a9a54f68a40a667cf014bf06eed9baa12966702ad8296728486": {
+   "clips": {
+    "duraihim": "AD-654061-654705"
+   },
+   "category": "كيف كان النبي يسبح؟",
+   "index": 302
+  },
+  "ebc139fe013efa3761296081e254c14c9934178a7749a29156c3d1694862b552": {
+   "clips": {
+    "duraihim": "AD-202444-205746",
+    "shuwaihi": "SS-446490-448139"
+   },
+   "category": "الرُّقية الشرعية من القرآن الكريم",
+   "index": 311
+  },
+  "0a85c2b8e5e24e14c61bf3d241565d44193ee4acc1964ca209127f5354f21d1b": {
+   "clips": {
+    "duraihim": "AD-614339-618057"
+   },
+   "category": "الرُّقية الشرعية من السنة النبوية",
+   "index": 325
+  },
+  "27e72c51f0eb636f4a1de6d64b811855758e313a7ce8ef44f3df7bce6c0f3290": {
+   "clips": {
+    "shuwaihi": "SS-136111-137017"
+   },
+   "category": "أذكار الآذان",
+   "index": 84
+  },
+  "5204a047fe011e2d451918ada5f058e6be52bc00b49e352d4f68a4e1a5dd0e2e": {
+   "clips": {
+    "shuwaihi": "SS-139212-140186"
+   },
+   "category": "أذكار الآذان",
+   "index": 86
+  },
+  "a9ae9a7767d53d36a0f5a8a64dce8d255ebe774aa5483814b95d6326534404c5": {
+   "clips": {
+    "shuwaihi": "SS-344568-344922"
+   },
+   "category": "دعاء الركوع",
+   "index": 93
+  },
+  "a60af7f0ff433a8ab2ff9318ebeaeb8e52388498d0f9b8c80112768dbe44fe5b": {
+   "clips": {
+    "shuwaihi": "SS-400881-402235"
+   },
+   "category": "الأذكار بعد السلام من الصلاة",
+   "index": 126
+  },
+  "b3519d36fe2c32c8c446d6a971ee3f578d0c2b7e42cc6a6bff915204dc8b691e": {
+   "clips": {
+    "shuwaihi": "SS-264776-266781"
+   },
+   "category": "دعاء المريض الذي يئس من حياته",
+   "index": 187
+  },
+  "e2aca235e4e9c530023f4c2cf116a97ab09939df6e03d924b1445a065a4dc50f": {
+   "clips": {
+    "shuwaihi": "SS-492933-495335"
+   },
+   "category": "دعاء المتزوج و شراء الدابة",
+   "index": 227
+  },
+  "dbe340e76e7a502f7b50c8826105e133707dc9d48c85617e4f8dc130b6fb2c84": {
+   "clips": {
+    "shuwaihi": "SS-559323-561377"
+   },
+   "category": "الدعاء عند سماع صياح الديك ونهيق الحمار",
+   "index": 264
+  },
+  "ee485e2b12d289c1813fbf7e2f8769864437c24f4e07a561df2ad167916d7597": {
+   "clips": {
+    "shuwaihi": "SS-561835-563380"
+   },
+   "category": "دعاء نباح الكلب بالليل",
+   "index": 265
+  },
+  "e2fc2f80f230513955a51c04c7519e74948ddecbe23abc0a20361eea2ef0110d": {
+   "clips": {
+    "shuwaihi": "SS-159343-160487"
+   },
+   "category": "الرُّقية الشرعية من القرآن الكريم",
+   "index": 309
   }
  }
 }

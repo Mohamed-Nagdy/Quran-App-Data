@@ -123,15 +123,16 @@ Translations were prepared with AI assistance and read twice; they do not replac
 <!-- audio-counts: update this table and the total line from manifest.json when clips are added -->
 | Reciter and source | Clips | Adhkar | Licence |
 |---|---:|---:|---|
-| [Muhammad Jumah](https://opendua.org/licence/audio) | 152 | 166 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Muhammad Jumah](https://opendua.org/licence/audio) | 153 | 167 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Faris Abbad](https://islamhouse.com/ar/audios/289563/) | 27 | 28 | By permission only |
-| [Hamad Al-Duraihim](https://islamhouse.com/ar/audios/263352/) | 18 | 18 | By permission only |
+| [Hamad Al-Duraihim](https://islamhouse.com/ar/audios/263352/) | 136 | 144 | By permission only |
+| [Sulaiman Al-Shuwaihi](https://islamhouse.com/ar/audios/2799103/) | 78 | 83 | By permission only |
 
-197 clips for 190 dhikr texts. They cover 210 of the 338 adhkar in the [translated list](#quizzes-and-translated-adhkar), where some texts appear more than once.
+394 clips for 232 dhikr texts. They cover 253 of the 338 adhkar in the [translated list](#quizzes-and-translated-adhkar), where some texts appear more than once.
 <!-- /audio-counts -->
 
 - **Muhammad Jumah:** you may reuse these under CC BY 4.0 with this credit: *Recitation by Muhammad Jumah for OpenDua*. A few files are cut from longer ones without re-encoding. OpenDua does not endorse any app that uses them.
-- **Faris Abbad and Hamad Al-Duraihim:** IslamHouse.com gave written permission to use these recordings in our free apps. There is **no open licence**, and that permission does not pass to you. Ask [IslamHouse](https://islamhouse.com) before using them. Credit lines: «حصن المسلم، بصوت فارس عباد. المصدر: IslamHouse.com» and «حصن المسلم، بصوت حمد الدريهم. المصدر: IslamHouse.com».
+- **Faris Abbad, Hamad Al-Duraihim and Sulaiman Al-Shuwaihi:** IslamHouse.com gave written permission to use these recordings in our free apps. There is **no open licence**, and that permission does not pass to you. Ask [IslamHouse](https://islamhouse.com) before using them. Credit lines: «حصن المسلم، بصوت فارس عباد. المصدر: IslamHouse.com» and «حصن المسلم، بصوت حمد الدريهم. المصدر: IslamHouse.com» and «حصن المسلم، بصوت سليمان الشويهي. المصدر: IslamHouse.com».
 
 ## Adhkar and names
 

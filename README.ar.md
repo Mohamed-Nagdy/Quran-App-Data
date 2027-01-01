@@ -133,15 +133,16 @@ git sparse-checkout set AppContent quran_metadata
 <!-- audio-counts: update this table and the total line from manifest.json when clips are added -->
 | القارئ والمصدر | المقاطع | الأذكار | الترخيص |
 |---|---:|---:|---|
-| [محمد جمعة](https://opendua.org/licence/audio) | 152 | 166 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [محمد جمعة](https://opendua.org/licence/audio) | 153 | 167 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [فارس عباد](https://islamhouse.com/ar/audios/289563/) | 27 | 28 | بإذن خاص فقط |
-| [حمد الدريهم](https://islamhouse.com/ar/audios/263352/) | 18 | 18 | بإذن خاص فقط |
+| [حمد الدريهم](https://islamhouse.com/ar/audios/263352/) | 136 | 144 | بإذن خاص فقط |
+| [سليمان الشويهي](https://islamhouse.com/ar/audios/2799103/) | 78 | 83 | بإذن خاص فقط |
 
-المجموع 197 مقطعًا لـ 190 نصًّا من الأذكار، وهي تغطي 210 من الـ338 في القائمة المترجمة، إذ يتكرر بعض النصوص فيها.
+المجموع 394 مقطعًا لـ 232 نصًّا من الأذكار، وهي تغطي 253 من الـ338 في القائمة المترجمة، إذ يتكرر بعض النصوص فيها.
 <!-- /audio-counts -->
 
 - **محمد جمعة:** يجوز لك استخدامها وفق CC BY 4.0 مع ذكر: «بصوت محمد جمعة، من مشروع OpenDua». وبعض الملفات مقطوعة من ملفات أطول دون إعادة ترميز. ولا يعني ذلك أن OpenDua تزكّي أي تطبيق يستخدمها.
-- **فارس عباد وحمد الدريهم:** أذن IslamHouse.com كتابةً باستخدامها في تطبيقاتنا المجانية. وليس لها **ترخيص مفتوح**، ولا ينتقل هذا الإذن إليك. فاستأذن [IslamHouse](https://islamhouse.com) قبل استخدامها. وسطر المصدر: «حصن المسلم، بصوت فارس عباد. المصدر: IslamHouse.com» و«حصن المسلم، بصوت حمد الدريهم. المصدر: IslamHouse.com».
+- **فارس عباد وحمد الدريهم وسليمان الشويهي:** أذن IslamHouse.com كتابةً باستخدامها في تطبيقاتنا المجانية. وليس لها **ترخيص مفتوح**، ولا ينتقل هذا الإذن إليك. فاستأذن [IslamHouse](https://islamhouse.com) قبل استخدامها. وسطر المصدر: «حصن المسلم، بصوت فارس عباد. المصدر: IslamHouse.com» و«حصن المسلم، بصوت حمد الدريهم. المصدر: IslamHouse.com» و«حصن المسلم، بصوت سليمان الشويهي. المصدر: IslamHouse.com».
 
 ## الأذكار والأسماء
 
