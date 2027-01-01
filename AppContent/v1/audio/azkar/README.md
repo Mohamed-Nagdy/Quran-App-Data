@@ -7,5 +7,6 @@ Recitation by Muhammad Jumah for OpenDua. Licence: [CC BY 4.0](https://creativec
 The files are from OpenDua audio release v0.0.3, unchanged except OD-070-a, -b, -c and OD-082-a, which are cut from OD-070 and OD-082 without re-encoding. OpenDua does not endorse any app that uses them.
 
 ## faris/
-Recitation by Faris Abbad, published on IslamHouse.com: https://islamhouse.com/ar/audios/289563
-The files are cut from the chapter recordings without re-encoding.
+«حصن المسلم، بصوت فارس عباد. المصدر: IslamHouse.com»: https://islamhouse.com/ar/audios/289563/
+Used with IslamHouse.com's written permission for free apps. No open licence.
+Cut from the chapter recordings without re-encoding.
